@@ -1,0 +1,2414 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.10.14, pytest-9.0.2, pluggy-1.6.0 -- /Users/ananyasood/.pyenv/versions/3.10.14/bin/python3.10
+cachedir: .pytest_cache
+hypothesis profile 'default'
+rootdir: /Users/ananyasood/C206 Project/cs206project
+plugins: anyio-4.12.1, hypothesis-6.151.9
+collecting ... collected 1167 items
+
+test_*.py::test_ad_mix_mismatched_lengths_raises PASSED                  [  0%]
+test_*.py::test_ad_mix_empty_input_raises PASSED                         [  0%]
+test_*.py::test_ad_mix_output_length_preserved PASSED                    [  0%]
+test_*.py::test_ad_mix_interpolates_toward_target PASSED                 [  0%]
+test_*.py::test_ad_mix_damping_zero_returns_current PASSED               [  0%]
+test_*.py::test_ad_mix_damping_one_returns_target PASSED                 [  0%]
+test_*.py::test_ad_mix_output_is_list PASSED                             [  0%]
+test_*.py::test_adjust_allocation_mismatched_raises PASSED               [  0%]
+test_*.py::test_adjust_allocation_empty_raises PASSED                    [  0%]
+test_*.py::test_adjust_allocation_output_length PASSED                   [  0%]
+test_*.py::test_adjust_allocation_damping_zero PASSED                    [  0%]
+test_*.py::test_adjust_allocation_damping_one PASSED                     [  1%]
+test_*.py::test_adjust_allocation_interpolates PASSED                    [  1%]
+test_*.py::test_adjust_allocation_output_is_list PASSED                  [  1%]
+test_*.py::test_adjust_portfolio_mismatched_raises PASSED                [  1%]
+test_*.py::test_adjust_portfolio_empty_raises PASSED                     [  1%]
+test_*.py::test_adjust_portfolio_output_length PASSED                    [  1%]
+test_*.py::test_adjust_portfolio_damping_zero PASSED                     [  1%]
+test_*.py::test_adjust_portfolio_damping_one PASSED                      [  1%]
+test_*.py::test_adjust_portfolio_interpolates PASSED                     [  1%]
+test_*.py::test_adjust_portfolio_output_is_list PASSED                   [  1%]
+test_*.py::test_adjust_queue_mismatched_raises PASSED                    [  1%]
+test_*.py::test_adjust_queue_empty_raises PASSED                         [  1%]
+test_*.py::test_adjust_queue_output_length PASSED                        [  2%]
+test_*.py::test_adjust_queue_damping_zero PASSED                         [  2%]
+test_*.py::test_adjust_queue_damping_one PASSED                          [  2%]
+test_*.py::test_adjust_queue_interpolates PASSED                         [  2%]
+test_*.py::test_adjust_queue_output_is_list PASSED                       [  2%]
+test_*.py::test_adjust_supply_mismatched_raises PASSED                   [  2%]
+test_*.py::test_adjust_supply_empty_raises PASSED                        [  2%]
+test_*.py::test_adjust_supply_output_length PASSED                       [  2%]
+test_*.py::test_adjust_supply_damping_zero PASSED                        [  2%]
+test_*.py::test_adjust_supply_damping_one PASSED                         [  2%]
+test_*.py::test_adjust_supply_interpolates PASSED                        [  2%]
+test_*.py::test_adjust_supply_output_is_list PASSED                      [  2%]
+test_*.py::test_bandwidth_rebalance_length PASSED                        [  3%]
+test_*.py::test_bandwidth_rebalance_damping_zero PASSED                  [  3%]
+test_*.py::test_bandwidth_rebalance_damping_one PASSED                   [  3%]
+test_*.py::test_bandwidth_rebalance_interpolates PASSED                  [  3%]
+test_*.py::test_budget_mix_length PASSED                                 [  3%]
+test_*.py::test_budget_mix_damping_zero PASSED                           [  3%]
+test_*.py::test_budget_mix_damping_one PASSED                            [  3%]
+test_*.py::test_budget_mix_interpolates PASSED                           [  3%]
+test_*.py::test_load_mix_length PASSED                                   [  3%]
+test_*.py::test_load_mix_damping_zero PASSED                             [  3%]
+test_*.py::test_load_mix_damping_one PASSED                              [  3%]
+test_*.py::test_load_mix_interpolates PASSED                             [  4%]
+test_*.py::test_priority_mix_length PASSED                               [  4%]
+test_*.py::test_priority_mix_damping_zero PASSED                         [  4%]
+test_*.py::test_priority_mix_damping_one PASSED                          [  4%]
+test_*.py::test_priority_mix_interpolates PASSED                         [  4%]
+test_*.py::test_realign_cache_length PASSED                              [  4%]
+test_*.py::test_realign_cache_damping_zero PASSED                        [  4%]
+test_*.py::test_realign_cache_damping_one PASSED                         [  4%]
+test_*.py::test_realign_cache_interpolates PASSED                        [  4%]
+test_*.py::test_realign_power_length PASSED                              [  4%]
+test_*.py::test_realign_power_damping_zero PASSED                        [  4%]
+test_*.py::test_realign_power_damping_one PASSED                         [  4%]
+test_*.py::test_realign_power_interpolates PASSED                        [  5%]
+test_*.py::test_realign_replica_length PASSED                            [  5%]
+test_*.py::test_realign_replica_damping_zero PASSED                      [  5%]
+test_*.py::test_realign_replica_damping_one PASSED                       [  5%]
+test_*.py::test_realign_replica_interpolates PASSED                      [  5%]
+test_*.py::test_storage_mix_length PASSED                                [  5%]
+test_*.py::test_storage_mix_damping_zero PASSED                          [  5%]
+test_*.py::test_storage_mix_damping_one PASSED                           [  5%]
+test_*.py::test_storage_mix_interpolates PASSED                          [  5%]
+test_*.py::test_allocate_bonus_cut_conservation PASSED                   [  5%]
+test_*.py::test_allocate_bonus_cut_output_length PASSED                  [  5%]
+test_*.py::test_allocate_bonus_cut_nonneg_shares PASSED                  [  5%]
+test_*.py::test_allocate_bonus_cut_fee_deducted PASSED                   [  6%]
+test_*.py::test_allocate_bonus_cut_empty_ratios_raises PASSED            [  6%]
+test_*.py::test_allocate_bonus_cut_negative_amount_raises PASSED         [  6%]
+test_*.py::test_allocate_bounty_cut_conservation PASSED                  [  6%]
+test_*.py::test_allocate_bounty_cut_output_length PASSED                 [  6%]
+test_*.py::test_allocate_bounty_cut_nonneg_shares PASSED                 [  6%]
+test_*.py::test_allocate_bounty_cut_fee_deducted PASSED                  [  6%]
+test_*.py::test_allocate_bounty_cut_empty_ratios_raises PASSED           [  6%]
+test_*.py::test_allocate_bounty_cut_negative_amount_raises PASSED        [  6%]
+test_*.py::test_allocate_budget_cut_conservation PASSED                  [  6%]
+test_*.py::test_allocate_budget_cut_output_length PASSED                 [  6%]
+test_*.py::test_allocate_budget_cut_nonneg_shares PASSED                 [  7%]
+test_*.py::test_allocate_budget_cut_fee_deducted PASSED                  [  7%]
+test_*.py::test_allocate_budget_cut_empty_ratios_raises PASSED           [  7%]
+test_*.py::test_allocate_budget_cut_negative_amount_raises PASSED        [  7%]
+test_*.py::test_allocate_pool_cut_conservation PASSED                    [  7%]
+test_*.py::test_allocate_pool_cut_output_length PASSED                   [  7%]
+test_*.py::test_allocate_pool_cut_nonneg_shares PASSED                   [  7%]
+test_*.py::test_allocate_pool_cut_fee_deducted PASSED                    [  7%]
+test_*.py::test_allocate_pool_cut_empty_ratios_raises PASSED             [  7%]
+test_*.py::test_allocate_pool_cut_negative_amount_raises PASSED          [  7%]
+test_*.py::test_allocate_prize_cut_conservation PASSED                   [  7%]
+test_*.py::test_allocate_prize_cut_output_length PASSED                  [  7%]
+test_*.py::test_allocate_prize_cut_nonneg_shares PASSED                  [  8%]
+test_*.py::test_allocate_prize_cut_fee_deducted PASSED                   [  8%]
+test_*.py::test_allocate_prize_cut_empty_ratios_raises PASSED            [  8%]
+test_*.py::test_allocate_prize_cut_negative_amount_raises PASSED         [  8%]
+test_*.py::test_award_payout_conservation PASSED                         [  8%]
+test_*.py::test_award_payout_output_length PASSED                        [  8%]
+test_*.py::test_award_payout_nonneg_shares PASSED                        [  8%]
+test_*.py::test_award_payout_fee_deducted PASSED                         [  8%]
+test_*.py::test_award_payout_empty_ratios_raises PASSED                  [  8%]
+test_*.py::test_award_payout_negative_amount_raises PASSED               [  8%]
+test_*.py::test_bill_payout_conservation PASSED                          [  8%]
+test_*.py::test_bill_payout_output_length PASSED                         [  8%]
+test_*.py::test_bill_payout_nonneg_shares PASSED                         [  9%]
+test_*.py::test_bill_payout_fee_deducted PASSED                          [  9%]
+test_*.py::test_bill_payout_empty_ratios_raises PASSED                   [  9%]
+test_*.py::test_bill_payout_negative_amount_raises PASSED                [  9%]
+test_*.py::test_credit_share_conservation PASSED                         [  9%]
+test_*.py::test_credit_share_output_length PASSED                        [  9%]
+test_*.py::test_credit_share_nonneg_shares PASSED                        [  9%]
+test_*.py::test_credit_share_fee_deducted PASSED                         [  9%]
+test_*.py::test_credit_share_empty_ratios_raises PASSED                  [  9%]
+test_*.py::test_credit_share_negative_amount_raises PASSED               [  9%]
+test_*.py::test_divide_coupon_conservation PASSED                        [  9%]
+test_*.py::test_divide_coupon_output_length PASSED                       [ 10%]
+test_*.py::test_divide_coupon_nonneg_shares PASSED                       [ 10%]
+test_*.py::test_divide_coupon_fee_deducted PASSED                        [ 10%]
+test_*.py::test_divide_coupon_empty_ratios_raises PASSED                 [ 10%]
+test_*.py::test_divide_coupon_negative_amount_raises PASSED              [ 10%]
+test_*.py::test_divide_refund_conservation PASSED                        [ 10%]
+test_*.py::test_divide_refund_output_length PASSED                       [ 10%]
+test_*.py::test_divide_refund_nonneg_shares PASSED                       [ 10%]
+test_*.py::test_divide_refund_fee_deducted PASSED                        [ 10%]
+test_*.py::test_divide_refund_empty_ratios_raises PASSED                 [ 10%]
+test_*.py::test_divide_refund_negative_amount_raises PASSED              [ 10%]
+test_*.py::test_donation_share_conservation PASSED                       [ 10%]
+test_*.py::test_donation_share_output_length PASSED                      [ 11%]
+test_*.py::test_donation_share_nonneg_shares PASSED                      [ 11%]
+test_*.py::test_donation_share_fee_deducted PASSED                       [ 11%]
+test_*.py::test_donation_share_empty_ratios_raises PASSED                [ 11%]
+test_*.py::test_donation_share_negative_amount_raises PASSED             [ 11%]
+test_*.py::test_fee_splitter_conservation PASSED                         [ 11%]
+test_*.py::test_fee_splitter_output_length PASSED                        [ 11%]
+test_*.py::test_fee_splitter_nonneg_shares PASSED                        [ 11%]
+test_*.py::test_fee_splitter_fee_deducted PASSED                         [ 11%]
+test_*.py::test_fee_splitter_empty_ratios_raises PASSED                  [ 11%]
+test_*.py::test_fee_splitter_negative_amount_raises PASSED               [ 11%]
+test_*.py::test_grant_share_conservation PASSED                          [ 11%]
+test_*.py::test_grant_share_output_length PASSED                         [ 12%]
+test_*.py::test_grant_share_nonneg_shares PASSED                         [ 12%]
+test_*.py::test_grant_share_fee_deducted PASSED                          [ 12%]
+test_*.py::test_grant_share_empty_ratios_raises PASSED                   [ 12%]
+test_*.py::test_grant_share_negative_amount_raises PASSED                [ 12%]
+test_*.py::test_payment_payout_conservation PASSED                       [ 12%]
+test_*.py::test_payment_payout_output_length PASSED                      [ 12%]
+test_*.py::test_payment_payout_nonneg_shares PASSED                      [ 12%]
+test_*.py::test_payment_payout_fee_deducted PASSED                       [ 12%]
+test_*.py::test_payment_payout_empty_ratios_raises PASSED                [ 12%]
+test_*.py::test_payment_payout_negative_amount_raises PASSED             [ 12%]
+test_*.py::test_rebate_splitter_conservation PASSED                      [ 13%]
+test_*.py::test_rebate_splitter_output_length PASSED                     [ 13%]
+test_*.py::test_rebate_splitter_nonneg_shares PASSED                     [ 13%]
+test_*.py::test_rebate_splitter_fee_deducted PASSED                      [ 13%]
+test_*.py::test_rebate_splitter_empty_ratios_raises PASSED               [ 13%]
+test_*.py::test_rebate_splitter_negative_amount_raises PASSED            [ 13%]
+test_*.py::test_revenue_share_conservation PASSED                        [ 13%]
+test_*.py::test_revenue_share_output_length PASSED                       [ 13%]
+test_*.py::test_revenue_share_nonneg_shares PASSED                       [ 13%]
+test_*.py::test_revenue_share_fee_deducted PASSED                        [ 13%]
+test_*.py::test_revenue_share_empty_ratios_raises PASSED                 [ 13%]
+test_*.py::test_revenue_share_negative_amount_raises PASSED              [ 13%]
+test_*.py::test_royalty_payout_conservation PASSED                       [ 14%]
+test_*.py::test_royalty_payout_output_length PASSED                      [ 14%]
+test_*.py::test_royalty_payout_nonneg_shares PASSED                      [ 14%]
+test_*.py::test_royalty_payout_fee_deducted PASSED                       [ 14%]
+test_*.py::test_royalty_payout_empty_ratios_raises PASSED                [ 14%]
+test_*.py::test_royalty_payout_negative_amount_raises PASSED             [ 14%]
+test_*.py::test_subsidy_payout_conservation PASSED                       [ 14%]
+test_*.py::test_subsidy_payout_output_length PASSED                      [ 14%]
+test_*.py::test_subsidy_payout_nonneg_shares PASSED                      [ 14%]
+test_*.py::test_subsidy_payout_fee_deducted PASSED                       [ 14%]
+test_*.py::test_subsidy_payout_empty_ratios_raises PASSED                [ 14%]
+test_*.py::test_subsidy_payout_negative_amount_raises PASSED             [ 14%]
+test_*.py::test_tip_share_conservation PASSED                            [ 15%]
+test_*.py::test_tip_share_output_length PASSED                           [ 15%]
+test_*.py::test_tip_share_nonneg_shares PASSED                           [ 15%]
+test_*.py::test_tip_share_fee_deducted PASSED                            [ 15%]
+test_*.py::test_tip_share_empty_ratios_raises PASSED                     [ 15%]
+test_*.py::test_tip_share_negative_amount_raises PASSED                  [ 15%]
+test_*.py::test_api_rate_guard_empty_ts_allowed PASSED                   [ 15%]
+test_*.py::test_api_rate_guard_returns_two_tuple PASSED                  [ 15%]
+test_*.py::test_api_rate_guard_first_is_bool PASSED                      [ 15%]
+test_*.py::test_api_rate_guard_remaining_nonneg_when_allowed PASSED      [ 15%]
+test_*.py::test_limit_api_empty_ts_allowed PASSED                        [ 15%]
+test_*.py::test_limit_api_returns_two_tuple PASSED                       [ 16%]
+test_*.py::test_limit_api_first_is_bool PASSED                           [ 16%]
+test_*.py::test_limit_api_remaining_nonneg_when_allowed PASSED           [ 16%]
+test_*.py::test_limit_job_empty_ts_allowed PASSED                        [ 16%]
+test_*.py::test_limit_job_returns_two_tuple PASSED                       [ 16%]
+test_*.py::test_limit_job_first_is_bool PASSED                           [ 16%]
+test_*.py::test_limit_job_remaining_nonneg_when_allowed PASSED           [ 16%]
+test_*.py::test_limit_message_empty_ts_allowed PASSED                    [ 16%]
+test_*.py::test_limit_message_returns_two_tuple PASSED                   [ 16%]
+test_*.py::test_limit_message_first_is_bool PASSED                       [ 16%]
+test_*.py::test_limit_message_remaining_nonneg_when_allowed PASSED       [ 16%]
+test_*.py::test_limit_ping_empty_ts_allowed PASSED                       [ 16%]
+test_*.py::test_limit_ping_returns_two_tuple PASSED                      [ 17%]
+test_*.py::test_limit_ping_first_is_bool PASSED                          [ 17%]
+test_*.py::test_limit_ping_remaining_nonneg_when_allowed PASSED          [ 17%]
+test_*.py::test_limit_query_empty_ts_allowed PASSED                      [ 17%]
+test_*.py::test_limit_query_returns_two_tuple PASSED                     [ 17%]
+test_*.py::test_limit_query_first_is_bool PASSED                         [ 17%]
+test_*.py::test_limit_query_remaining_nonneg_when_allowed PASSED         [ 17%]
+test_*.py::test_limit_sensor_empty_ts_allowed PASSED                     [ 17%]
+test_*.py::test_limit_sensor_returns_two_tuple PASSED                    [ 17%]
+test_*.py::test_limit_sensor_first_is_bool PASSED                        [ 17%]
+test_*.py::test_limit_sensor_remaining_nonneg_when_allowed PASSED        [ 17%]
+test_*.py::test_login_throttle_empty_ts_allowed PASSED                   [ 17%]
+test_*.py::test_login_throttle_returns_two_tuple PASSED                  [ 18%]
+test_*.py::test_login_throttle_first_is_bool PASSED                      [ 18%]
+test_*.py::test_login_throttle_remaining_nonneg_when_allowed PASSED      [ 18%]
+test_*.py::test_heartbeat_throttle_empty_ts_allowed PASSED               [ 18%]
+test_*.py::test_heartbeat_throttle_returns_two_tuple PASSED              [ 18%]
+test_*.py::test_heartbeat_throttle_first_is_bool PASSED                  [ 18%]
+test_*.py::test_heartbeat_throttle_remaining_nonneg_when_allowed PASSED  [ 18%]
+test_*.py::test_task_throttle_empty_ts_allowed PASSED                    [ 18%]
+test_*.py::test_task_throttle_returns_two_tuple PASSED                   [ 18%]
+test_*.py::test_task_throttle_first_is_bool PASSED                       [ 18%]
+test_*.py::test_task_throttle_remaining_nonneg_when_allowed PASSED       [ 18%]
+test_*.py::test_read_throttle_empty_ts_allowed PASSED                    [ 19%]
+test_*.py::test_read_throttle_returns_two_tuple PASSED                   [ 19%]
+test_*.py::test_read_throttle_first_is_bool PASSED                       [ 19%]
+test_*.py::test_read_throttle_remaining_nonneg_when_allowed PASSED       [ 19%]
+test_*.py::test_email_send_quota_empty_ts_allowed PASSED                 [ 19%]
+test_*.py::test_email_send_quota_returns_two_tuple PASSED                [ 19%]
+test_*.py::test_email_send_quota_first_is_bool PASSED                    [ 19%]
+test_*.py::test_email_send_quota_remaining_nonneg_when_allowed PASSED    [ 19%]
+test_*.py::test_notification_gate_empty_ts_allowed PASSED                [ 19%]
+test_*.py::test_notification_gate_returns_two_tuple PASSED               [ 19%]
+test_*.py::test_notification_gate_first_is_bool PASSED                   [ 19%]
+test_*.py::test_notification_gate_remaining_nonneg_when_allowed PASSED   [ 19%]
+test_*.py::test_guard_email_empty_ts_allowed PASSED                      [ 20%]
+test_*.py::test_guard_email_returns_two_tuple PASSED                     [ 20%]
+test_*.py::test_guard_email_first_is_bool PASSED                         [ 20%]
+test_*.py::test_guard_email_remaining_nonneg_when_allowed PASSED         [ 20%]
+test_*.py::test_guard_search_empty_ts_allowed PASSED                     [ 20%]
+test_*.py::test_guard_search_returns_two_tuple PASSED                    [ 20%]
+test_*.py::test_guard_search_first_is_bool PASSED                        [ 20%]
+test_*.py::test_guard_search_remaining_nonneg_when_allowed PASSED        [ 20%]
+test_*.py::test_guard_write_empty_ts_allowed PASSED                      [ 20%]
+test_*.py::test_guard_write_returns_two_tuple PASSED                     [ 20%]
+test_*.py::test_guard_write_first_is_bool PASSED                         [ 20%]
+test_*.py::test_guard_write_remaining_nonneg_when_allowed PASSED         [ 20%]
+test_*.py::test_event_gate_empty_ts_allowed PASSED                       [ 21%]
+test_*.py::test_event_gate_returns_two_tuple PASSED                      [ 21%]
+test_*.py::test_event_gate_first_is_bool PASSED                          [ 21%]
+test_*.py::test_event_gate_remaining_nonneg_when_allowed PASSED          [ 21%]
+test_*.py::test_upload_gate_empty_ts_allowed PASSED                      [ 21%]
+test_*.py::test_upload_gate_returns_two_tuple PASSED                     [ 21%]
+test_*.py::test_upload_gate_first_is_bool PASSED                         [ 21%]
+test_*.py::test_upload_gate_remaining_nonneg_when_allowed PASSED         [ 21%]
+test_*.py::test_traffic_shaping_gate_empty_ts_allowed PASSED             [ 21%]
+test_*.py::test_traffic_shaping_gate_returns_two_tuple PASSED            [ 21%]
+test_*.py::test_traffic_shaping_gate_first_is_bool PASSED                [ 21%]
+test_*.py::test_traffic_shaping_gate_remaining_nonneg_when_allowed PASSED [ 22%]
+test_*.py::test_billing_gate_empty_ts_allowed PASSED                     [ 22%]
+test_*.py::test_billing_gate_returns_two_tuple PASSED                    [ 22%]
+test_*.py::test_billing_gate_first_is_bool PASSED                        [ 22%]
+test_*.py::test_billing_gate_remaining_nonneg_when_allowed PASSED        [ 22%]
+test_*.py::test_backlog_rolling_avg_nonpositive_window_raises PASSED     [ 22%]
+test_*.py::test_backlog_rolling_avg_empty_values_raises PASSED           [ 22%]
+test_*.py::test_backlog_rolling_avg_result_is_mean FAILED                [ 22%]
+test_*.py::test_backlog_rolling_avg_only_uses_last_window PASSED         [ 22%]
+test_*.py::test_backlog_rolling_avg_nonneg_for_nonneg PASSED             [ 22%]
+test_*.py::test_backlog_rolling_avg_constant_series FAILED               [ 22%]
+test_*.py::test_energy_window_avg_nonpositive_window_raises PASSED       [ 22%]
+test_*.py::test_energy_window_avg_empty_values_raises PASSED             [ 23%]
+test_*.py::test_energy_window_avg_result_is_mean FAILED                  [ 23%]
+test_*.py::test_energy_window_avg_only_uses_last_window PASSED           [ 23%]
+test_*.py::test_energy_window_avg_nonneg_for_nonneg PASSED               [ 23%]
+test_*.py::test_energy_window_avg_constant_series FAILED                 [ 23%]
+test_*.py::test_fuel_moving_mean_nonpositive_window_raises PASSED        [ 23%]
+test_*.py::test_fuel_moving_mean_empty_values_raises PASSED              [ 23%]
+test_*.py::test_fuel_moving_mean_result_is_mean FAILED                   [ 23%]
+test_*.py::test_fuel_moving_mean_only_uses_last_window PASSED            [ 23%]
+test_*.py::test_fuel_moving_mean_nonneg_for_nonneg PASSED                [ 23%]
+test_*.py::test_fuel_moving_mean_constant_series FAILED                  [ 23%]
+test_*.py::test_latency_rolling_avg_nonpositive_window_raises PASSED     [ 23%]
+test_*.py::test_latency_rolling_avg_empty_values_raises PASSED           [ 24%]
+test_*.py::test_latency_rolling_avg_result_is_mean FAILED                [ 24%]
+test_*.py::test_latency_rolling_avg_only_uses_last_window PASSED         [ 24%]
+test_*.py::test_latency_rolling_avg_nonneg_for_nonneg PASSED             [ 24%]
+test_*.py::test_latency_rolling_avg_constant_series FAILED               [ 24%]
+test_*.py::test_load_rolling_avg_nonpositive_window_raises PASSED        [ 24%]
+test_*.py::test_load_rolling_avg_empty_values_raises PASSED              [ 24%]
+test_*.py::test_load_rolling_avg_result_is_mean FAILED                   [ 24%]
+test_*.py::test_load_rolling_avg_only_uses_last_window PASSED            [ 24%]
+test_*.py::test_load_rolling_avg_nonneg_for_nonneg PASSED                [ 24%]
+test_*.py::test_load_rolling_avg_constant_series FAILED                  [ 24%]
+test_*.py::test_memory_moving_mean_nonpositive_window_raises PASSED      [ 25%]
+test_*.py::test_memory_moving_mean_empty_values_raises PASSED            [ 25%]
+test_*.py::test_memory_moving_mean_result_is_mean FAILED                 [ 25%]
+test_*.py::test_memory_moving_mean_only_uses_last_window PASSED          [ 25%]
+test_*.py::test_memory_moving_mean_nonneg_for_nonneg PASSED              [ 25%]
+test_*.py::test_memory_moving_mean_constant_series FAILED                [ 25%]
+test_*.py::test_metric_rolling_avg_nonpositive_window_raises PASSED      [ 25%]
+test_*.py::test_metric_rolling_avg_empty_values_raises PASSED            [ 25%]
+test_*.py::test_metric_rolling_avg_result_is_mean FAILED                 [ 25%]
+test_*.py::test_metric_rolling_avg_only_uses_last_window PASSED          [ 25%]
+test_*.py::test_metric_rolling_avg_nonneg_for_nonneg PASSED              [ 25%]
+test_*.py::test_metric_rolling_avg_constant_series FAILED                [ 25%]
+test_*.py::test_packets_window_avg_nonpositive_window_raises PASSED      [ 26%]
+test_*.py::test_packets_window_avg_empty_values_raises PASSED            [ 26%]
+test_*.py::test_packets_window_avg_result_is_mean FAILED                 [ 26%]
+test_*.py::test_packets_window_avg_only_uses_last_window PASSED          [ 26%]
+test_*.py::test_packets_window_avg_nonneg_for_nonneg PASSED              [ 26%]
+test_*.py::test_packets_window_avg_constant_series FAILED                [ 26%]
+test_*.py::test_queue_window_avg_nonpositive_window_raises PASSED        [ 26%]
+test_*.py::test_queue_window_avg_empty_values_raises PASSED              [ 26%]
+test_*.py::test_queue_window_avg_result_is_mean FAILED                   [ 26%]
+test_*.py::test_queue_window_avg_only_uses_last_window PASSED            [ 26%]
+test_*.py::test_queue_window_avg_nonneg_for_nonneg PASSED                [ 26%]
+test_*.py::test_queue_window_avg_constant_series FAILED                  [ 26%]
+test_*.py::test_sales_window_avg_nonpositive_window_raises PASSED        [ 27%]
+test_*.py::test_sales_window_avg_empty_values_raises PASSED              [ 27%]
+test_*.py::test_sales_window_avg_result_is_mean FAILED                   [ 27%]
+test_*.py::test_sales_window_avg_only_uses_last_window PASSED            [ 27%]
+test_*.py::test_sales_window_avg_nonneg_for_nonneg PASSED                [ 27%]
+test_*.py::test_sales_window_avg_constant_series FAILED                  [ 27%]
+test_*.py::test_sensor_window_avg_nonpositive_window_raises PASSED       [ 27%]
+test_*.py::test_sensor_window_avg_empty_values_raises PASSED             [ 27%]
+test_*.py::test_sensor_window_avg_result_is_mean FAILED                  [ 27%]
+test_*.py::test_sensor_window_avg_only_uses_last_window PASSED           [ 27%]
+test_*.py::test_sensor_window_avg_nonneg_for_nonneg PASSED               [ 27%]
+test_*.py::test_sensor_window_avg_constant_series FAILED                 [ 28%]
+test_*.py::test_temperature_window_avg_nonpositive_window_raises PASSED  [ 28%]
+test_*.py::test_temperature_window_avg_empty_values_raises PASSED        [ 28%]
+test_*.py::test_temperature_window_avg_result_is_mean FAILED             [ 28%]
+test_*.py::test_temperature_window_avg_only_uses_last_window PASSED      [ 28%]
+test_*.py::test_temperature_window_avg_nonneg_for_nonneg PASSED          [ 28%]
+test_*.py::test_temperature_window_avg_constant_series FAILED            [ 28%]
+test_*.py::test_views_moving_mean_nonpositive_window_raises PASSED       [ 28%]
+test_*.py::test_views_moving_mean_empty_values_raises PASSED             [ 28%]
+test_*.py::test_views_moving_mean_result_is_mean FAILED                  [ 28%]
+test_*.py::test_views_moving_mean_only_uses_last_window PASSED           [ 28%]
+test_*.py::test_views_moving_mean_nonneg_for_nonneg PASSED               [ 28%]
+test_*.py::test_views_moving_mean_constant_series FAILED                 [ 29%]
+test_*.py::test_volume_moving_mean_nonpositive_window_raises PASSED      [ 29%]
+test_*.py::test_volume_moving_mean_empty_values_raises PASSED            [ 29%]
+test_*.py::test_volume_moving_mean_result_is_mean FAILED                 [ 29%]
+test_*.py::test_volume_moving_mean_only_uses_last_window PASSED          [ 29%]
+test_*.py::test_volume_moving_mean_nonneg_for_nonneg PASSED              [ 29%]
+test_*.py::test_volume_moving_mean_constant_series FAILED                [ 29%]
+test_*.py::test_blend_levels_output_sorted PASSED                        [ 29%]
+test_*.py::test_blend_levels_output_length PASSED                        [ 29%]
+test_*.py::test_blend_levels_contains_all PASSED                         [ 29%]
+test_*.py::test_blend_levels_empty_left PASSED                           [ 29%]
+test_*.py::test_blend_levels_empty_right PASSED                          [ 29%]
+test_*.py::test_blend_levels_both_empty PASSED                           [ 30%]
+test_*.py::test_blend_margins_output_sorted PASSED                       [ 30%]
+test_*.py::test_blend_margins_output_length PASSED                       [ 30%]
+test_*.py::test_blend_margins_contains_all PASSED                        [ 30%]
+test_*.py::test_blend_margins_empty_left PASSED                          [ 30%]
+test_*.py::test_blend_margins_empty_right PASSED                         [ 30%]
+test_*.py::test_blend_margins_both_empty PASSED                          [ 30%]
+test_*.py::test_blend_orders_output_sorted PASSED                        [ 30%]
+test_*.py::test_blend_orders_output_length PASSED                        [ 30%]
+test_*.py::test_blend_orders_contains_all PASSED                         [ 30%]
+test_*.py::test_blend_orders_empty_left PASSED                           [ 30%]
+test_*.py::test_blend_orders_empty_right PASSED                          [ 31%]
+test_*.py::test_blend_orders_both_empty PASSED                           [ 31%]
+test_*.py::test_blend_supplies_output_sorted PASSED                      [ 31%]
+test_*.py::test_blend_supplies_output_length PASSED                      [ 31%]
+test_*.py::test_blend_supplies_contains_all PASSED                       [ 31%]
+test_*.py::test_blend_supplies_empty_left PASSED                         [ 31%]
+test_*.py::test_blend_supplies_empty_right PASSED                        [ 31%]
+test_*.py::test_blend_supplies_both_empty PASSED                         [ 31%]
+test_*.py::test_combine_depths_output_sorted PASSED                      [ 31%]
+test_*.py::test_combine_depths_output_length PASSED                      [ 31%]
+test_*.py::test_combine_depths_contains_all PASSED                       [ 31%]
+test_*.py::test_combine_depths_empty_left PASSED                         [ 31%]
+test_*.py::test_combine_depths_empty_right PASSED                        [ 32%]
+test_*.py::test_combine_depths_both_empty PASSED                         [ 32%]
+test_*.py::test_combine_offsets_output_sorted PASSED                     [ 32%]
+test_*.py::test_combine_offsets_output_length PASSED                     [ 32%]
+test_*.py::test_combine_offsets_contains_all PASSED                      [ 32%]
+test_*.py::test_combine_offsets_empty_left PASSED                        [ 32%]
+test_*.py::test_combine_offsets_empty_right PASSED                       [ 32%]
+test_*.py::test_combine_offsets_both_empty PASSED                        [ 32%]
+test_*.py::test_combine_requests_output_sorted PASSED                    [ 32%]
+test_*.py::test_combine_requests_output_length PASSED                    [ 32%]
+test_*.py::test_combine_requests_contains_all PASSED                     [ 32%]
+test_*.py::test_combine_requests_empty_left PASSED                       [ 32%]
+test_*.py::test_combine_requests_empty_right PASSED                      [ 33%]
+test_*.py::test_combine_requests_both_empty PASSED                       [ 33%]
+test_*.py::test_combine_responses_output_sorted PASSED                   [ 33%]
+test_*.py::test_combine_responses_output_length PASSED                   [ 33%]
+test_*.py::test_combine_responses_contains_all PASSED                    [ 33%]
+test_*.py::test_combine_responses_empty_left PASSED                      [ 33%]
+test_*.py::test_combine_responses_empty_right PASSED                     [ 33%]
+test_*.py::test_combine_responses_both_empty PASSED                      [ 33%]
+test_*.py::test_combine_scores_output_sorted PASSED                      [ 33%]
+test_*.py::test_combine_scores_output_length PASSED                      [ 33%]
+test_*.py::test_combine_scores_contains_all PASSED                       [ 33%]
+test_*.py::test_combine_scores_empty_left PASSED                         [ 34%]
+test_*.py::test_combine_scores_empty_right PASSED                        [ 34%]
+test_*.py::test_combine_scores_both_empty PASSED                         [ 34%]
+test_*.py::test_latencies_merge_output_sorted PASSED                     [ 34%]
+test_*.py::test_latencies_merge_output_length PASSED                     [ 34%]
+test_*.py::test_latencies_merge_contains_all PASSED                      [ 34%]
+test_*.py::test_latencies_merge_empty_left PASSED                        [ 34%]
+test_*.py::test_latencies_merge_empty_right PASSED                       [ 34%]
+test_*.py::test_latencies_merge_both_empty PASSED                        [ 34%]
+test_*.py::test_histogram_bucket_merge_output_sorted PASSED              [ 34%]
+test_*.py::test_histogram_bucket_merge_output_length PASSED              [ 34%]
+test_*.py::test_histogram_bucket_merge_contains_all PASSED               [ 34%]
+test_*.py::test_histogram_bucket_merge_empty_left PASSED                 [ 35%]
+test_*.py::test_histogram_bucket_merge_empty_right PASSED                [ 35%]
+test_*.py::test_histogram_bucket_merge_both_empty PASSED                 [ 35%]
+test_*.py::test_ids_merge_output_sorted PASSED                           [ 35%]
+test_*.py::test_ids_merge_output_length PASSED                           [ 35%]
+test_*.py::test_ids_merge_contains_all PASSED                            [ 35%]
+test_*.py::test_ids_merge_empty_left PASSED                              [ 35%]
+test_*.py::test_ids_merge_empty_right PASSED                             [ 35%]
+test_*.py::test_ids_merge_both_empty PASSED                              [ 35%]
+test_*.py::test_grades_union_output_sorted PASSED                        [ 35%]
+test_*.py::test_grades_union_output_length PASSED                        [ 35%]
+test_*.py::test_grades_union_contains_all PASSED                         [ 35%]
+test_*.py::test_grades_union_empty_left PASSED                           [ 36%]
+test_*.py::test_grades_union_empty_right PASSED                          [ 36%]
+test_*.py::test_grades_union_both_empty PASSED                           [ 36%]
+test_*.py::test_pages_union_output_sorted PASSED                         [ 36%]
+test_*.py::test_pages_union_output_length PASSED                         [ 36%]
+test_*.py::test_pages_union_contains_all PASSED                          [ 36%]
+test_*.py::test_pages_union_empty_left PASSED                            [ 36%]
+test_*.py::test_pages_union_empty_right PASSED                           [ 36%]
+test_*.py::test_pages_union_both_empty PASSED                            [ 36%]
+test_*.py::test_demands_union_output_sorted PASSED                       [ 36%]
+test_*.py::test_demands_union_output_length PASSED                       [ 36%]
+test_*.py::test_demands_union_contains_all PASSED                        [ 37%]
+test_*.py::test_demands_union_empty_left PASSED                          [ 37%]
+test_*.py::test_demands_union_empty_right PASSED                         [ 37%]
+test_*.py::test_demands_union_both_empty PASSED                          [ 37%]
+test_*.py::test_weights_union_output_sorted PASSED                       [ 37%]
+test_*.py::test_weights_union_output_length PASSED                       [ 37%]
+test_*.py::test_weights_union_contains_all PASSED                        [ 37%]
+test_*.py::test_weights_union_empty_left PASSED                          [ 37%]
+test_*.py::test_weights_union_empty_right PASSED                         [ 37%]
+test_*.py::test_weights_union_both_empty PASSED                          [ 37%]
+test_*.py::test_calibrate_latency_degen_raises PASSED                    [ 37%]
+test_*.py::test_calibrate_latency_at_x0 PASSED                           [ 37%]
+test_*.py::test_calibrate_latency_at_x1 PASSED                           [ 38%]
+test_*.py::test_calibrate_latency_midpoint PASSED                        [ 38%]
+test_*.py::test_calibrate_latency_returns_float PASSED                   [ 38%]
+test_*.py::test_calibrate_lift_degen_raises PASSED                       [ 38%]
+test_*.py::test_calibrate_lift_at_x0 PASSED                              [ 38%]
+test_*.py::test_calibrate_lift_at_x1 PASSED                              [ 38%]
+test_*.py::test_calibrate_lift_midpoint PASSED                           [ 38%]
+test_*.py::test_calibrate_lift_returns_float PASSED                      [ 38%]
+test_*.py::test_calibrate_loss_degen_raises PASSED                       [ 38%]
+test_*.py::test_calibrate_loss_at_x0 PASSED                              [ 38%]
+test_*.py::test_calibrate_loss_at_x1 PASSED                              [ 38%]
+test_*.py::test_calibrate_loss_midpoint PASSED                           [ 38%]
+test_*.py::test_calibrate_loss_returns_float PASSED                      [ 39%]
+test_*.py::test_calibrate_pressure_degen_raises PASSED                   [ 39%]
+test_*.py::test_calibrate_pressure_at_x0 PASSED                          [ 39%]
+test_*.py::test_calibrate_pressure_at_x1 PASSED                          [ 39%]
+test_*.py::test_calibrate_pressure_midpoint PASSED                       [ 39%]
+test_*.py::test_calibrate_pressure_returns_float PASSED                  [ 39%]
+test_*.py::test_calibrate_quality_degen_raises PASSED                    [ 39%]
+test_*.py::test_calibrate_quality_at_x0 PASSED                           [ 39%]
+test_*.py::test_calibrate_quality_at_x1 PASSED                           [ 39%]
+test_*.py::test_calibrate_quality_midpoint PASSED                        [ 39%]
+test_*.py::test_calibrate_quality_returns_float PASSED                   [ 39%]
+test_*.py::test_calibrate_score_degen_raises PASSED                      [ 40%]
+test_*.py::test_calibrate_score_at_x0 PASSED                             [ 40%]
+test_*.py::test_calibrate_score_at_x1 PASSED                             [ 40%]
+test_*.py::test_calibrate_score_midpoint PASSED                          [ 40%]
+test_*.py::test_calibrate_score_returns_float PASSED                     [ 40%]
+test_*.py::test_calibrate_trend_degen_raises PASSED                      [ 40%]
+test_*.py::test_calibrate_trend_at_x0 PASSED                             [ 40%]
+test_*.py::test_calibrate_trend_at_x1 PASSED                             [ 40%]
+test_*.py::test_calibrate_trend_midpoint PASSED                          [ 40%]
+test_*.py::test_calibrate_trend_returns_float PASSED                     [ 40%]
+test_*.py::test_config_interpolate_degen_raises PASSED                   [ 40%]
+test_*.py::test_config_interpolate_at_x0 PASSED                          [ 40%]
+test_*.py::test_config_interpolate_at_x1 PASSED                          [ 41%]
+test_*.py::test_config_interpolate_midpoint PASSED                       [ 41%]
+test_*.py::test_config_interpolate_returns_float PASSED                  [ 41%]
+test_*.py::test_confidence_trendline_degen_raises PASSED                 [ 41%]
+test_*.py::test_confidence_trendline_at_x0 PASSED                        [ 41%]
+test_*.py::test_confidence_trendline_at_x1 PASSED                        [ 41%]
+test_*.py::test_confidence_trendline_midpoint PASSED                     [ 41%]
+test_*.py::test_confidence_trendline_returns_float PASSED                [ 41%]
+test_*.py::test_cost_trendline_degen_raises PASSED                       [ 41%]
+test_*.py::test_cost_trendline_at_x0 PASSED                              [ 41%]
+test_*.py::test_cost_trendline_at_x1 PASSED                              [ 41%]
+test_*.py::test_cost_trendline_midpoint PASSED                           [ 41%]
+test_*.py::test_cost_trendline_returns_float PASSED                      [ 42%]
+test_*.py::test_demand_curve_degen_raises PASSED                         [ 42%]
+test_*.py::test_demand_curve_at_x0 PASSED                                [ 42%]
+test_*.py::test_demand_curve_at_x1 PASSED                                [ 42%]
+test_*.py::test_demand_curve_midpoint PASSED                             [ 42%]
+test_*.py::test_demand_curve_returns_float PASSED                        [ 42%]
+test_*.py::test_demand_forecast_curve_degen_raises PASSED                [ 42%]
+test_*.py::test_demand_forecast_curve_at_x0 PASSED                       [ 42%]
+test_*.py::test_demand_forecast_curve_at_x1 PASSED                       [ 42%]
+test_*.py::test_demand_forecast_curve_midpoint PASSED                    [ 42%]
+test_*.py::test_demand_forecast_curve_returns_float PASSED               [ 42%]
+test_*.py::test_gain_trendline_degen_raises PASSED                       [ 43%]
+test_*.py::test_gain_trendline_at_x0 PASSED                              [ 43%]
+test_*.py::test_gain_trendline_at_x1 PASSED                              [ 43%]
+test_*.py::test_gain_trendline_midpoint PASSED                           [ 43%]
+test_*.py::test_gain_trendline_returns_float PASSED                      [ 43%]
+test_*.py::test_growth_trendline_degen_raises PASSED                     [ 43%]
+test_*.py::test_growth_trendline_at_x0 PASSED                            [ 43%]
+test_*.py::test_growth_trendline_at_x1 PASSED                            [ 43%]
+test_*.py::test_growth_trendline_midpoint PASSED                         [ 43%]
+test_*.py::test_growth_trendline_returns_float PASSED                    [ 43%]
+test_*.py::test_probability_curve_degen_raises PASSED                    [ 43%]
+test_*.py::test_probability_curve_at_x0 PASSED                           [ 43%]
+test_*.py::test_probability_curve_at_x1 PASSED                           [ 44%]
+test_*.py::test_probability_curve_midpoint PASSED                        [ 44%]
+test_*.py::test_probability_curve_returns_float PASSED                   [ 44%]
+test_*.py::test_rating_curve_degen_raises PASSED                         [ 44%]
+test_*.py::test_rating_curve_at_x0 PASSED                                [ 44%]
+test_*.py::test_rating_curve_at_x1 PASSED                                [ 44%]
+test_*.py::test_rating_curve_midpoint PASSED                             [ 44%]
+test_*.py::test_rating_curve_returns_float PASSED                        [ 44%]
+test_*.py::test_speed_trendline_degen_raises PASSED                      [ 44%]
+test_*.py::test_speed_trendline_at_x0 PASSED                             [ 44%]
+test_*.py::test_speed_trendline_at_x1 PASSED                             [ 44%]
+test_*.py::test_speed_trendline_midpoint PASSED                          [ 44%]
+test_*.py::test_speed_trendline_returns_float PASSED                     [ 45%]
+test_*.py::test_throughput_trendline_degen_raises PASSED                 [ 45%]
+test_*.py::test_throughput_trendline_at_x0 PASSED                        [ 45%]
+test_*.py::test_throughput_trendline_at_x1 PASSED                        [ 45%]
+test_*.py::test_throughput_trendline_midpoint PASSED                     [ 45%]
+test_*.py::test_throughput_trendline_returns_float PASSED                [ 45%]
+test_*.py::test_coverage_interp_degen_raises PASSED                      [ 45%]
+test_*.py::test_coverage_interp_at_x0 PASSED                             [ 45%]
+test_*.py::test_coverage_interp_at_x1 PASSED                             [ 45%]
+test_*.py::test_coverage_interp_midpoint PASSED                          [ 45%]
+test_*.py::test_coverage_interp_returns_float PASSED                     [ 45%]
+test_*.py::test_cache_entry_ttl_missing_key_none PASSED                  [ 46%]
+test_*.py::test_cache_entry_ttl_expired_none PASSED                      [ 46%]
+test_*.py::test_cache_entry_ttl_valid_returns_value PASSED               [ 46%]
+test_*.py::test_cache_entry_ttl_idempotent PASSED                        [ 46%]
+test_*.py::test_cached_inventory_missing_key_none PASSED                 [ 46%]
+test_*.py::test_cached_inventory_expired_none PASSED                     [ 46%]
+test_*.py::test_cached_inventory_valid_returns_value PASSED              [ 46%]
+test_*.py::test_cached_inventory_idempotent PASSED                       [ 46%]
+test_*.py::test_cached_manifest_missing_key_none PASSED                  [ 46%]
+test_*.py::test_cached_manifest_expired_none PASSED                      [ 46%]
+test_*.py::test_cached_manifest_valid_returns_value PASSED               [ 46%]
+test_*.py::test_cached_manifest_idempotent PASSED                        [ 46%]
+test_*.py::test_cached_metric_missing_key_none PASSED                    [ 47%]
+test_*.py::test_cached_metric_expired_none PASSED                        [ 47%]
+test_*.py::test_cached_metric_valid_returns_value PASSED                 [ 47%]
+test_*.py::test_cached_metric_idempotent PASSED                          [ 47%]
+test_*.py::test_cached_preference_missing_key_none PASSED                [ 47%]
+test_*.py::test_cached_preference_expired_none PASSED                    [ 47%]
+test_*.py::test_cached_preference_valid_returns_value PASSED             [ 47%]
+test_*.py::test_cached_preference_idempotent PASSED                      [ 47%]
+test_*.py::test_cached_route_missing_key_none PASSED                     [ 47%]
+test_*.py::test_cached_route_expired_none PASSED                         [ 47%]
+test_*.py::test_cached_route_valid_returns_value PASSED                  [ 47%]
+test_*.py::test_cached_route_idempotent PASSED                           [ 47%]
+test_*.py::test_catalog_cache_missing_key_none PASSED                    [ 48%]
+test_*.py::test_catalog_cache_expired_none PASSED                        [ 48%]
+test_*.py::test_catalog_cache_valid_returns_value PASSED                 [ 48%]
+test_*.py::test_catalog_cache_idempotent PASSED                          [ 48%]
+test_*.py::test_config_expiry_missing_key_none PASSED                    [ 48%]
+test_*.py::test_config_expiry_expired_none PASSED                        [ 48%]
+test_*.py::test_config_expiry_valid_returns_value PASSED                 [ 48%]
+test_*.py::test_config_expiry_idempotent PASSED                          [ 48%]
+test_*.py::test_draft_cache_missing_key_none PASSED                      [ 48%]
+test_*.py::test_draft_cache_expired_none PASSED                          [ 48%]
+test_*.py::test_draft_cache_valid_returns_value PASSED                   [ 48%]
+test_*.py::test_draft_cache_idempotent PASSED                            [ 49%]
+test_*.py::test_embedding_lookup_cache_missing_key_none PASSED           [ 49%]
+test_*.py::test_embedding_lookup_cache_expired_none FAILED               [ 49%]
+test_*.py::test_embedding_lookup_cache_valid_returns_value PASSED        [ 49%]
+test_*.py::test_embedding_lookup_cache_idempotent PASSED                 [ 49%]
+test_*.py::test_feature_cache_missing_key_none PASSED                    [ 49%]
+test_*.py::test_feature_cache_expired_none PASSED                        [ 49%]
+test_*.py::test_feature_cache_valid_returns_value PASSED                 [ 49%]
+test_*.py::test_feature_cache_idempotent PASSED                          [ 49%]
+test_*.py::test_offer_expiry_missing_key_none PASSED                     [ 49%]
+test_*.py::test_offer_expiry_expired_none PASSED                         [ 49%]
+test_*.py::test_offer_expiry_valid_returns_value PASSED                  [ 49%]
+test_*.py::test_offer_expiry_idempotent PASSED                           [ 50%]
+test_*.py::test_prediction_cache_missing_key_none PASSED                 [ 50%]
+test_*.py::test_prediction_cache_expired_none PASSED                     [ 50%]
+test_*.py::test_prediction_cache_valid_returns_value PASSED              [ 50%]
+test_*.py::test_prediction_cache_idempotent PASSED                       [ 50%]
+test_*.py::test_price_cache_missing_key_none PASSED                      [ 50%]
+test_*.py::test_price_cache_expired_none PASSED                          [ 50%]
+test_*.py::test_price_cache_valid_returns_value PASSED                   [ 50%]
+test_*.py::test_price_cache_idempotent PASSED                            [ 50%]
+test_*.py::test_profile_expiry_missing_key_none PASSED                   [ 50%]
+test_*.py::test_profile_expiry_expired_none PASSED                       [ 50%]
+test_*.py::test_profile_expiry_valid_returns_value PASSED                [ 50%]
+test_*.py::test_profile_expiry_idempotent PASSED                         [ 51%]
+test_*.py::test_redis_like_expiry_missing_key_none PASSED                [ 51%]
+test_*.py::test_redis_like_expiry_expired_none PASSED                    [ 51%]
+test_*.py::test_redis_like_expiry_valid_returns_value PASSED             [ 51%]
+test_*.py::test_redis_like_expiry_idempotent PASSED                      [ 51%]
+test_*.py::test_session_memo_missing_key_none PASSED                     [ 51%]
+test_*.py::test_session_memo_expired_none PASSED                         [ 51%]
+test_*.py::test_session_memo_valid_returns_value PASSED                  [ 51%]
+test_*.py::test_session_memo_idempotent PASSED                           [ 51%]
+test_*.py::test_token_cache_missing_key_none PASSED                      [ 51%]
+test_*.py::test_token_cache_expired_none PASSED                          [ 51%]
+test_*.py::test_token_cache_valid_returns_value PASSED                   [ 52%]
+test_*.py::test_token_cache_idempotent PASSED                            [ 52%]
+test_*.py::test_warm_cache_loader_missing_key_none PASSED                [ 52%]
+test_*.py::test_warm_cache_loader_expired_none PASSED                    [ 52%]
+test_*.py::test_warm_cache_loader_valid_returns_value PASSED             [ 52%]
+test_*.py::test_warm_cache_loader_idempotent PASSED                      [ 52%]
+test_*.py::test_calendar_slot_insert_invalid_window_raises PASSED        [ 52%]
+test_*.py::test_calendar_slot_insert_empty_accepts PASSED                [ 52%]
+test_*.py::test_calendar_slot_insert_returns_two_tuple PASSED            [ 52%]
+test_*.py::test_calendar_slot_insert_first_is_bool PASSED                [ 52%]
+test_*.py::test_calendar_slot_insert_overlap_false PASSED                [ 52%]
+test_*.py::test_plan_appointment_slot_invalid_window_raises PASSED       [ 52%]
+test_*.py::test_plan_appointment_slot_empty_accepts PASSED               [ 53%]
+test_*.py::test_plan_appointment_slot_returns_two_tuple PASSED           [ 53%]
+test_*.py::test_plan_appointment_slot_first_is_bool PASSED               [ 53%]
+test_*.py::test_plan_appointment_slot_overlap_false PASSED               [ 53%]
+test_*.py::test_plan_conference_slot_invalid_window_raises PASSED        [ 53%]
+test_*.py::test_plan_conference_slot_empty_accepts PASSED                [ 53%]
+test_*.py::test_plan_conference_slot_returns_two_tuple PASSED            [ 53%]
+test_*.py::test_plan_conference_slot_first_is_bool PASSED                [ 53%]
+test_*.py::test_plan_conference_slot_overlap_false PASSED                [ 53%]
+test_*.py::test_plan_delivery_slot_invalid_window_raises PASSED          [ 53%]
+test_*.py::test_plan_delivery_slot_empty_accepts PASSED                  [ 53%]
+test_*.py::test_plan_delivery_slot_returns_two_tuple PASSED              [ 53%]
+test_*.py::test_plan_delivery_slot_first_is_bool PASSED                  [ 54%]
+test_*.py::test_plan_delivery_slot_overlap_false PASSED                  [ 54%]
+test_*.py::test_plan_desk_slot_invalid_window_raises PASSED              [ 54%]
+test_*.py::test_plan_desk_slot_empty_accepts PASSED                      [ 54%]
+test_*.py::test_plan_desk_slot_returns_two_tuple PASSED                  [ 54%]
+test_*.py::test_plan_desk_slot_first_is_bool PASSED                      [ 54%]
+test_*.py::test_plan_desk_slot_overlap_false PASSED                      [ 54%]
+test_*.py::test_plan_upgrade_slot_invalid_window_raises PASSED           [ 54%]
+test_*.py::test_plan_upgrade_slot_empty_accepts PASSED                   [ 54%]
+test_*.py::test_plan_upgrade_slot_returns_two_tuple PASSED               [ 54%]
+test_*.py::test_plan_upgrade_slot_first_is_bool PASSED                   [ 54%]
+test_*.py::test_plan_upgrade_slot_overlap_false PASSED                   [ 55%]
+test_*.py::test_downtime_booking_invalid_window_raises PASSED            [ 55%]
+test_*.py::test_downtime_booking_empty_accepts PASSED                    [ 55%]
+test_*.py::test_downtime_booking_returns_two_tuple PASSED                [ 55%]
+test_*.py::test_downtime_booking_first_is_bool PASSED                    [ 55%]
+test_*.py::test_downtime_booking_overlap_false PASSED                    [ 55%]
+test_*.py::test_inspection_booking_invalid_window_raises PASSED          [ 55%]
+test_*.py::test_inspection_booking_empty_accepts PASSED                  [ 55%]
+test_*.py::test_inspection_booking_returns_two_tuple PASSED              [ 55%]
+test_*.py::test_inspection_booking_first_is_bool PASSED                  [ 55%]
+test_*.py::test_inspection_booking_overlap_false PASSED                  [ 55%]
+test_*.py::test_machine_booking_invalid_window_raises PASSED             [ 55%]
+test_*.py::test_machine_booking_empty_accepts PASSED                     [ 56%]
+test_*.py::test_machine_booking_returns_two_tuple PASSED                 [ 56%]
+test_*.py::test_machine_booking_first_is_bool PASSED                     [ 56%]
+test_*.py::test_machine_booking_overlap_false PASSED                     [ 56%]
+test_*.py::test_maintenance_booking_invalid_window_raises PASSED         [ 56%]
+test_*.py::test_maintenance_booking_empty_accepts PASSED                 [ 56%]
+test_*.py::test_maintenance_booking_returns_two_tuple PASSED             [ 56%]
+test_*.py::test_maintenance_booking_first_is_bool PASSED                 [ 56%]
+test_*.py::test_maintenance_booking_overlap_false PASSED                 [ 56%]
+test_*.py::test_reservation_booking_invalid_window_raises PASSED         [ 56%]
+test_*.py::test_reservation_booking_empty_accepts PASSED                 [ 56%]
+test_*.py::test_reservation_booking_returns_two_tuple PASSED             [ 56%]
+test_*.py::test_reservation_booking_first_is_bool PASSED                 [ 57%]
+test_*.py::test_reservation_booking_overlap_false PASSED                 [ 57%]
+test_*.py::test_reservation_overlap_check_invalid_window_raises PASSED   [ 57%]
+test_*.py::test_reservation_overlap_check_empty_accepts FAILED           [ 57%]
+test_*.py::test_reservation_overlap_check_returns_two_tuple PASSED       [ 57%]
+test_*.py::test_reservation_overlap_check_first_is_bool PASSED           [ 57%]
+test_*.py::test_reservation_overlap_check_overlap_false FAILED           [ 57%]
+test_*.py::test_reserve_band_invalid_window_raises PASSED                [ 57%]
+test_*.py::test_reserve_band_empty_accepts PASSED                        [ 57%]
+test_*.py::test_reserve_band_returns_two_tuple PASSED                    [ 57%]
+test_*.py::test_reserve_band_first_is_bool PASSED                        [ 57%]
+test_*.py::test_reserve_band_overlap_false PASSED                        [ 58%]
+test_*.py::test_reserve_lane_invalid_window_raises PASSED                [ 58%]
+test_*.py::test_reserve_lane_empty_accepts PASSED                        [ 58%]
+test_*.py::test_reserve_lane_returns_two_tuple PASSED                    [ 58%]
+test_*.py::test_reserve_lane_first_is_bool PASSED                        [ 58%]
+test_*.py::test_reserve_lane_overlap_false PASSED                        [ 58%]
+test_*.py::test_reserve_slot_invalid_window_raises PASSED                [ 58%]
+test_*.py::test_reserve_slot_empty_accepts PASSED                        [ 58%]
+test_*.py::test_reserve_slot_returns_two_tuple PASSED                    [ 58%]
+test_*.py::test_reserve_slot_first_is_bool PASSED                        [ 58%]
+test_*.py::test_reserve_slot_overlap_false PASSED                        [ 58%]
+test_*.py::test_room_reservation_invalid_window_raises PASSED            [ 58%]
+test_*.py::test_room_reservation_empty_accepts PASSED                    [ 59%]
+test_*.py::test_room_reservation_returns_two_tuple PASSED                [ 59%]
+test_*.py::test_room_reservation_first_is_bool PASSED                    [ 59%]
+test_*.py::test_room_reservation_overlap_false PASSED                    [ 59%]
+test_*.py::test_schedule_call_invalid_window_raises PASSED               [ 59%]
+test_*.py::test_schedule_call_empty_accepts PASSED                       [ 59%]
+test_*.py::test_schedule_call_returns_two_tuple PASSED                   [ 59%]
+test_*.py::test_schedule_call_first_is_bool PASSED                       [ 59%]
+test_*.py::test_schedule_call_overlap_false PASSED                       [ 59%]
+test_*.py::test_schedule_car_invalid_window_raises PASSED                [ 59%]
+test_*.py::test_schedule_car_empty_accepts PASSED                        [ 59%]
+test_*.py::test_schedule_car_returns_two_tuple PASSED                    [ 59%]
+test_*.py::test_schedule_car_first_is_bool PASSED                        [ 60%]
+test_*.py::test_schedule_car_overlap_false PASSED                        [ 60%]
+test_*.py::test_schedule_demo_invalid_window_raises PASSED               [ 60%]
+test_*.py::test_schedule_demo_empty_accepts PASSED                       [ 60%]
+test_*.py::test_schedule_demo_returns_two_tuple PASSED                   [ 60%]
+test_*.py::test_schedule_demo_first_is_bool PASSED                       [ 60%]
+test_*.py::test_schedule_demo_overlap_false PASSED                       [ 60%]
+test_*.py::test_schedule_pickup_invalid_window_raises PASSED             [ 60%]
+test_*.py::test_schedule_pickup_empty_accepts PASSED                     [ 60%]
+test_*.py::test_schedule_pickup_returns_two_tuple PASSED                 [ 60%]
+test_*.py::test_schedule_pickup_first_is_bool PASSED                     [ 60%]
+test_*.py::test_schedule_pickup_overlap_false PASSED                     [ 61%]
+test_*.py::test_schedule_training_invalid_window_raises PASSED           [ 61%]
+test_*.py::test_schedule_training_empty_accepts PASSED                   [ 61%]
+test_*.py::test_schedule_training_returns_two_tuple PASSED               [ 61%]
+test_*.py::test_schedule_training_first_is_bool PASSED                   [ 61%]
+test_*.py::test_schedule_training_overlap_false PASSED                   [ 61%]
+test_*.py::test_schedule_window_invalid_window_raises PASSED             [ 61%]
+test_*.py::test_schedule_window_empty_accepts PASSED                     [ 61%]
+test_*.py::test_schedule_window_returns_two_tuple PASSED                 [ 61%]
+test_*.py::test_schedule_window_first_is_bool PASSED                     [ 61%]
+test_*.py::test_schedule_window_overlap_false PASSED                     [ 61%]
+test_*.py::test_batch_tally_increments PASSED                            [ 61%]
+test_*.py::test_batch_tally_result_positive PASSED                       [ 62%]
+test_*.py::test_batch_tally_capped PASSED                                [ 62%]
+test_*.py::test_bump_click_increments PASSED                             [ 62%]
+test_*.py::test_bump_click_result_positive PASSED                        [ 62%]
+test_*.py::test_bump_click_capped PASSED                                 [ 62%]
+test_*.py::test_bump_conversion_increments PASSED                        [ 62%]
+test_*.py::test_bump_conversion_result_positive PASSED                   [ 62%]
+test_*.py::test_bump_conversion_capped PASSED                            [ 62%]
+test_*.py::test_bump_job_increments PASSED                               [ 62%]
+test_*.py::test_bump_job_result_positive PASSED                          [ 62%]
+test_*.py::test_bump_job_capped PASSED                                   [ 62%]
+test_*.py::test_bump_purchase_increments PASSED                          [ 62%]
+test_*.py::test_bump_purchase_result_positive PASSED                     [ 63%]
+test_*.py::test_bump_purchase_capped PASSED                              [ 63%]
+test_*.py::test_bump_refund_increments PASSED                            [ 63%]
+test_*.py::test_bump_refund_result_positive PASSED                       [ 63%]
+test_*.py::test_bump_refund_capped PASSED                                [ 63%]
+test_*.py::test_error_meter_increments PASSED                            [ 63%]
+test_*.py::test_error_meter_result_positive PASSED                       [ 63%]
+test_*.py::test_error_meter_capped PASSED                                [ 63%]
+test_*.py::test_invoice_meter_increments PASSED                          [ 63%]
+test_*.py::test_invoice_meter_result_positive PASSED                     [ 63%]
+test_*.py::test_invoice_meter_capped PASSED                              [ 63%]
+test_*.py::test_login_tally_increments PASSED                            [ 64%]
+test_*.py::test_login_tally_result_positive PASSED                       [ 64%]
+test_*.py::test_login_tally_capped PASSED                                [ 64%]
+test_*.py::test_message_counter_increments PASSED                        [ 64%]
+test_*.py::test_message_counter_result_positive PASSED                   [ 64%]
+test_*.py::test_message_counter_capped PASSED                            [ 64%]
+test_*.py::test_retry_tally_increments PASSED                            [ 64%]
+test_*.py::test_retry_tally_result_positive PASSED                       [ 64%]
+test_*.py::test_retry_tally_capped PASSED                                [ 64%]
+test_*.py::test_task_tally_increments PASSED                             [ 64%]
+test_*.py::test_task_tally_result_positive PASSED                        [ 64%]
+test_*.py::test_task_tally_capped PASSED                                 [ 64%]
+test_*.py::test_track_api_increments PASSED                              [ 65%]
+test_*.py::test_track_api_result_positive PASSED                         [ 65%]
+test_*.py::test_track_api_capped PASSED                                  [ 65%]
+test_*.py::test_track_build_increments PASSED                            [ 65%]
+test_*.py::test_track_build_result_positive PASSED                       [ 65%]
+test_*.py::test_track_build_capped PASSED                                [ 65%]
+test_*.py::test_track_delivery_increments PASSED                         [ 65%]
+test_*.py::test_track_delivery_result_positive PASSED                    [ 65%]
+test_*.py::test_track_delivery_capped PASSED                             [ 65%]
+test_*.py::test_track_deployment_increments PASSED                       [ 65%]
+test_*.py::test_track_deployment_result_positive PASSED                  [ 65%]
+test_*.py::test_track_deployment_capped PASSED                           [ 65%]
+test_*.py::test_track_logout_increments PASSED                           [ 66%]
+test_*.py::test_track_logout_result_positive PASSED                      [ 66%]
+test_*.py::test_track_logout_capped PASSED                               [ 66%]
+test_*.py::test_track_release_increments PASSED                          [ 66%]
+test_*.py::test_track_release_result_positive PASSED                     [ 66%]
+test_*.py::test_track_release_capped PASSED                              [ 66%]
+test_*.py::test_view_tally_increments PASSED                             [ 66%]
+test_*.py::test_view_tally_result_positive PASSED                        [ 66%]
+test_*.py::test_view_tally_capped PASSED                                 [ 66%]
+test_*.py::test_warning_meter_increments PASSED                          [ 66%]
+test_*.py::test_warning_meter_result_positive PASSED                     [ 66%]
+test_*.py::test_warning_meter_capped PASSED                              [ 67%]
+test_*.py::test_bandwidth_budgeter_negative_total_raises PASSED          [ 67%]
+test_*.py::test_bandwidth_budgeter_invalid_weights_raises PASSED         [ 67%]
+test_*.py::test_bandwidth_budgeter_output_length PASSED                  [ 67%]
+test_*.py::test_bandwidth_budgeter_each_nonneg PASSED                    [ 67%]
+test_*.py::test_bandwidth_budgeter_sum_leq_total PASSED                  [ 67%]
+test_*.py::test_bandwidth_budgeter_equal_weights_equal_shares PASSED     [ 67%]
+test_*.py::test_budget_budgeter_negative_total_raises PASSED             [ 67%]
+test_*.py::test_budget_budgeter_invalid_weights_raises PASSED            [ 67%]
+test_*.py::test_budget_budgeter_output_length PASSED                     [ 67%]
+test_*.py::test_budget_budgeter_each_nonneg PASSED                       [ 67%]
+test_*.py::test_budget_budgeter_sum_leq_total PASSED                     [ 67%]
+test_*.py::test_budget_budgeter_equal_weights_equal_shares PASSED        [ 68%]
+test_*.py::test_cpu_allocator_negative_total_raises PASSED               [ 68%]
+test_*.py::test_cpu_allocator_invalid_weights_raises PASSED              [ 68%]
+test_*.py::test_cpu_allocator_output_length PASSED                       [ 68%]
+test_*.py::test_cpu_allocator_each_nonneg PASSED                         [ 68%]
+test_*.py::test_cpu_allocator_sum_leq_total PASSED                       [ 68%]
+test_*.py::test_cpu_allocator_equal_weights_equal_shares PASSED          [ 68%]
+test_*.py::test_credits_allocator_negative_total_raises PASSED           [ 68%]
+test_*.py::test_credits_allocator_invalid_weights_raises PASSED          [ 68%]
+test_*.py::test_credits_allocator_output_length PASSED                   [ 68%]
+test_*.py::test_credits_allocator_each_nonneg PASSED                     [ 68%]
+test_*.py::test_credits_allocator_sum_leq_total PASSED                   [ 68%]
+test_*.py::test_credits_allocator_equal_weights_equal_shares PASSED      [ 69%]
+test_*.py::test_quota_allocator_service_negative_total_raises PASSED     [ 69%]
+test_*.py::test_quota_allocator_service_invalid_weights_raises PASSED    [ 69%]
+test_*.py::test_quota_allocator_service_output_length PASSED             [ 69%]
+test_*.py::test_quota_allocator_service_each_nonneg PASSED               [ 69%]
+test_*.py::test_quota_allocator_service_sum_leq_total PASSED             [ 69%]
+test_*.py::test_quota_allocator_service_equal_weights_equal_shares PASSED [ 69%]
+test_*.py::test_schedule_shift_allocator_negative_total_raises PASSED    [ 69%]
+test_*.py::test_schedule_shift_allocator_invalid_weights_raises PASSED   [ 69%]
+test_*.py::test_schedule_shift_allocator_output_length PASSED            [ 69%]
+test_*.py::test_schedule_shift_allocator_each_nonneg PASSED              [ 69%]
+test_*.py::test_schedule_shift_allocator_sum_leq_total PASSED            [ 70%]
+test_*.py::test_schedule_shift_allocator_equal_weights_equal_shares PASSED [ 70%]
+test_*.py::test_tasks_allocator_negative_total_raises PASSED             [ 70%]
+test_*.py::test_tasks_allocator_invalid_weights_raises PASSED            [ 70%]
+test_*.py::test_tasks_allocator_output_length PASSED                     [ 70%]
+test_*.py::test_tasks_allocator_each_nonneg PASSED                       [ 70%]
+test_*.py::test_tasks_allocator_sum_leq_total PASSED                     [ 70%]
+test_*.py::test_tasks_allocator_equal_weights_equal_shares PASSED        [ 70%]
+test_*.py::test_water_allocator_negative_total_raises PASSED             [ 70%]
+test_*.py::test_water_allocator_invalid_weights_raises PASSED            [ 70%]
+test_*.py::test_water_allocator_output_length PASSED                     [ 70%]
+test_*.py::test_water_allocator_each_nonneg PASSED                       [ 70%]
+test_*.py::test_water_allocator_sum_leq_total PASSED                     [ 71%]
+test_*.py::test_water_allocator_equal_weights_equal_shares PASSED        [ 71%]
+test_*.py::test_plan_jobs_share_invalid_weights_raises PASSED            [ 71%]
+test_*.py::test_plan_jobs_share_negative_total_raises PASSED             [ 71%]
+test_*.py::test_plan_jobs_share_output_length PASSED                     [ 71%]
+test_*.py::test_plan_jobs_share_floored_ints PASSED                      [ 71%]
+test_*.py::test_plan_jobs_share_sum_floored_leq_total PASSED             [ 71%]
+test_*.py::test_plan_memo_invalid_weights_raises PASSED                  [ 71%]
+test_*.py::test_plan_memo_negative_total_raises PASSED                   [ 71%]
+test_*.py::test_plan_memo_output_length PASSED                           [ 71%]
+test_*.py::test_plan_memo_floored_ints PASSED                            [ 71%]
+test_*.py::test_plan_memo_sum_floored_leq_total PASSED                   [ 71%]
+test_*.py::test_plan_points_share_invalid_weights_raises PASSED          [ 72%]
+test_*.py::test_plan_points_share_negative_total_raises PASSED           [ 72%]
+test_*.py::test_plan_points_share_output_length PASSED                   [ 72%]
+test_*.py::test_plan_points_share_floored_ints PASSED                    [ 72%]
+test_*.py::test_plan_points_share_sum_floored_leq_total PASSED           [ 72%]
+test_*.py::test_plan_seats_share_invalid_weights_raises PASSED           [ 72%]
+test_*.py::test_plan_seats_share_negative_total_raises PASSED            [ 72%]
+test_*.py::test_plan_seats_share_output_length PASSED                    [ 72%]
+test_*.py::test_plan_seats_share_floored_ints PASSED                     [ 72%]
+test_*.py::test_plan_seats_share_sum_floored_leq_total PASSED            [ 72%]
+test_*.py::test_plan_tickets_share_invalid_weights_raises PASSED         [ 72%]
+test_*.py::test_plan_tickets_share_negative_total_raises PASSED          [ 73%]
+test_*.py::test_plan_tickets_share_output_length PASSED                  [ 73%]
+test_*.py::test_plan_tickets_share_floored_ints PASSED                   [ 73%]
+test_*.py::test_plan_tickets_share_sum_floored_leq_total PASSED          [ 73%]
+test_*.py::test_quota_for_capacity_invalid_weights_raises PASSED         [ 73%]
+test_*.py::test_quota_for_capacity_negative_total_raises PASSED          [ 73%]
+test_*.py::test_quota_for_capacity_output_length PASSED                  [ 73%]
+test_*.py::test_quota_for_capacity_floored_ints PASSED                   [ 73%]
+test_*.py::test_quota_for_capacity_sum_floored_leq_total PASSED          [ 73%]
+test_*.py::test_quota_for_fuel_invalid_weights_raises PASSED             [ 73%]
+test_*.py::test_quota_for_fuel_negative_total_raises PASSED              [ 73%]
+test_*.py::test_quota_for_fuel_output_length PASSED                      [ 73%]
+test_*.py::test_quota_for_fuel_floored_ints PASSED                       [ 74%]
+test_*.py::test_quota_for_fuel_sum_floored_leq_total PASSED              [ 74%]
+test_*.py::test_quota_for_inventory_invalid_weights_raises PASSED        [ 74%]
+test_*.py::test_quota_for_inventory_negative_total_raises PASSED         [ 74%]
+test_*.py::test_quota_for_inventory_output_length PASSED                 [ 74%]
+test_*.py::test_quota_for_inventory_floored_ints PASSED                  [ 74%]
+test_*.py::test_quota_for_inventory_sum_floored_leq_total PASSED         [ 74%]
+test_*.py::test_quota_for_memory_invalid_weights_raises PASSED           [ 74%]
+test_*.py::test_quota_for_memory_negative_total_raises PASSED            [ 74%]
+test_*.py::test_quota_for_memory_output_length PASSED                    [ 74%]
+test_*.py::test_quota_for_memory_floored_ints PASSED                     [ 74%]
+test_*.py::test_quota_for_memory_sum_floored_leq_total PASSED            [ 74%]
+test_*.py::test_quota_for_storage_invalid_weights_raises PASSED          [ 75%]
+test_*.py::test_quota_for_storage_negative_total_raises PASSED           [ 75%]
+test_*.py::test_quota_for_storage_output_length PASSED                   [ 75%]
+test_*.py::test_quota_for_storage_floored_ints PASSED                    [ 75%]
+test_*.py::test_quota_for_storage_sum_floored_leq_total PASSED           [ 75%]
+test_*.py::test_storage_quota_split_invalid_weights_raises PASSED        [ 75%]
+test_*.py::test_storage_quota_split_negative_total_raises PASSED         [ 75%]
+test_*.py::test_storage_quota_split_output_length PASSED                 [ 75%]
+test_*.py::test_storage_quota_split_floored_ints PASSED                  [ 75%]
+test_*.py::test_storage_quota_split_sum_floored_leq_total PASSED         [ 75%]
+test_*.py::test_attention_mask_merge_mismatched_raises PASSED            [ 75%]
+test_*.py::test_attention_mask_merge_both_true PASSED                    [ 76%]
+test_*.py::test_attention_mask_merge_both_false PASSED                   [ 76%]
+test_*.py::test_attention_mask_merge_uses_or PASSED                      [ 76%]
+test_*.py::test_attention_mask_merge_output_length PASSED                [ 76%]
+test_*.py::test_attention_mask_merge_output_is_list_of_bools PASSED      [ 76%]
+test_*.py::test_audit_window_filter_empty_returns_empty PASSED           [ 76%]
+test_*.py::test_audit_window_filter_results_within_window FAILED         [ 76%]
+test_*.py::test_audit_window_filter_result_subset PASSED                 [ 76%]
+test_*.py::test_audit_window_filter_returns_list PASSED                  [ 76%]
+test_*.py::test_rolling_errors_empty_returns_empty PASSED                [ 76%]
+test_*.py::test_rolling_errors_results_within_window PASSED              [ 76%]
+test_*.py::test_rolling_errors_result_subset PASSED                      [ 76%]
+test_*.py::test_rolling_errors_returns_list PASSED                       [ 77%]
+test_*.py::test_rolling_requests_empty_returns_empty PASSED              [ 77%]
+test_*.py::test_rolling_requests_results_within_window PASSED            [ 77%]
+test_*.py::test_rolling_requests_result_subset PASSED                    [ 77%]
+test_*.py::test_rolling_requests_returns_list PASSED                     [ 77%]
+test_*.py::test_rolling_retries_empty_returns_empty PASSED               [ 77%]
+test_*.py::test_rolling_retries_results_within_window PASSED             [ 77%]
+test_*.py::test_rolling_retries_result_subset PASSED                     [ 77%]
+test_*.py::test_rolling_retries_returns_list PASSED                      [ 77%]
+test_*.py::test_rolling_usage_empty_returns_empty PASSED                 [ 77%]
+test_*.py::test_rolling_usage_results_within_window PASSED               [ 77%]
+test_*.py::test_rolling_usage_result_subset PASSED                       [ 77%]
+test_*.py::test_rolling_usage_returns_list PASSED                        [ 78%]
+test_*.py::test_windowed_error_rate_empty_returns_empty PASSED           [ 78%]
+test_*.py::test_windowed_error_rate_results_within_window PASSED         [ 78%]
+test_*.py::test_windowed_error_rate_result_subset PASSED                 [ 78%]
+test_*.py::test_windowed_error_rate_returns_list PASSED                  [ 78%]
+test_*.py::test_batchnorm_running_mean_invalid_momentum_raises PASSED    [ 78%]
+test_*.py::test_batchnorm_running_mean_momentum_zero PASSED              [ 78%]
+test_*.py::test_batchnorm_running_mean_momentum_one PASSED               [ 78%]
+test_*.py::test_batchnorm_running_mean_between PASSED                    [ 78%]
+test_*.py::test_batchnorm_running_mean_correct_formula PASSED            [ 78%]
+test_*.py::test_feature_flag_invalid_percentage_raises PASSED            [ 78%]
+test_*.py::test_feature_flag_percentage_zero PASSED                      [ 79%]
+test_*.py::test_feature_flag_percentage_one PASSED                       [ 79%]
+test_*.py::test_feature_flag_deterministic PASSED                        [ 79%]
+test_*.py::test_feature_flag_returns_bool PASSED                         [ 79%]
+test_*.py::test_file_chunk_stitch_empty PASSED                           [ 79%]
+test_*.py::test_file_chunk_stitch_output_is_bytes PASSED                 [ 79%]
+test_*.py::test_file_chunk_stitch_contains_all_data FAILED               [ 79%]
+test_*.py::test_file_chunk_stitch_sorted_by_index FAILED                 [ 79%]
+test_*.py::test_gradient_clip_nonpositive_max_norm_raises PASSED         [ 79%]
+test_*.py::test_gradient_clip_empty_returns_empty PASSED                 [ 79%]
+test_*.py::test_gradient_clip_output_length PASSED                       [ 79%]
+test_*.py::test_gradient_clip_clipped_norm PASSED                        [ 79%]
+test_*.py::test_gradient_clip_unclipped_returns_same PASSED              [ 80%]
+test_*.py::test_gpu_memory_pool_nonpositive_capacity_raises PASSED       [ 80%]
+test_*.py::test_gpu_memory_pool_negative_request_raises PASSED           [ 80%]
+test_*.py::test_gpu_memory_pool_zero_request_empty_true PASSED           [ 80%]
+test_*.py::test_gpu_memory_pool_returns_bool PASSED                      [ 80%]
+test_*.py::test_gpu_memory_pool_over_capacity_false PASSED               [ 80%]
+test_*.py::test_gpu_memory_pool_under_capacity_true PASSED               [ 80%]
+test_*.py::test_kv_snapshot_existing_key PASSED                          [ 80%]
+test_*.py::test_kv_snapshot_missing_key_default_none PASSED              [ 80%]
+test_*.py::test_kv_snapshot_custom_default PASSED                        [ 80%]
+test_*.py::test_kv_snapshot_returns_correct_value FAILED                 [ 80%]
+test_*.py::test_ledger_negative_amount_raises PASSED                     [ 80%]
+test_*.py::test_ledger_unknown_kind_raises PASSED                        [ 81%]
+test_*.py::test_ledger_empty_returns_zero PASSED                         [ 81%]
+test_*.py::test_ledger_equal_credits_debits_zero PASSED                  [ 81%]
+test_*.py::test_ledger_credit_increases PASSED                           [ 81%]
+test_*.py::test_ledger_debit_decreases FAILED                            [ 81%]
+test_*.py::test_lr_warmup_nonpositive_steps_raises PASSED                [ 81%]
+test_*.py::test_lr_warmup_negative_step_raises PASSED                    [ 81%]
+test_*.py::test_lr_warmup_step_zero_returns_zero PASSED                  [ 81%]
+test_*.py::test_lr_warmup_post_warmup_returns_base PASSED                [ 81%]
+test_*.py::test_lr_warmup_during_warmup_scaled PASSED                    [ 81%]
+test_*.py::test_lr_warmup_monotonically_increases PASSED                 [ 81%]
+test_*.py::test_lru_negative_capacity_raises PASSED                      [ 82%]
+test_*.py::test_lru_capacity_zero_returns_empty PASSED                   [ 82%]
+test_*.py::test_lru_output_length_leq_capacity PASSED                    [ 82%]
+test_*.py::test_lru_at_capacity_length PASSED                            [ 82%]
+test_*.py::test_lru_evicts_oldest_first PASSED                           [ 82%]
+test_*.py::test_optimizer_negative_loss_raises PASSED                    [ 82%]
+test_*.py::test_optimizer_zero_loss_true PASSED                          [ 82%]
+test_*.py::test_optimizer_nan_loss_returns_bool PASSED                   [ 82%]
+test_*.py::test_optimizer_over_max_false PASSED                          [ 82%]
+test_*.py::test_optimizer_returns_bool PASSED                            [ 82%]
+test_*.py::test_percentile_empty_raises PASSED                           [ 82%]
+test_*.py::test_percentile_invalid_q_raises PASSED                       [ 82%]
+test_*.py::test_percentile_q_zero_first_element PASSED                   [ 83%]
+test_*.py::test_percentile_q_one_last_element PASSED                     [ 83%]
+test_*.py::test_percentile_result_within_range PASSED                    [ 83%]
+test_*.py::test_shard_nonpositive_raises PASSED                          [ 83%]
+test_*.py::test_shard_result_in_valid_range PASSED                       [ 83%]
+test_*.py::test_shard_deterministic PASSED                               [ 83%]
+test_*.py::test_retry_backoff_negative_raises PASSED                     [ 83%]
+test_*.py::test_retry_backoff_positive PASSED                            [ 83%]
+test_*.py::test_retry_backoff_increases PASSED                           [ 83%]
+test_*.py::test_token_bucket_returns_tuple PASSED                        [ 83%]
+test_*.py::test_token_bucket_sufficient PASSED                           [ 83%]
+test_*.py::test_token_bucket_insufficient PASSED                         [ 83%]
+test_*.py::test_replica_sync_output_length FAILED                        [ 84%]
+test_*.py::test_replica_sync_all_nonneg PASSED                           [ 84%]
+test_*.py::test_pager_nonpositive_page_size_raises PASSED                [ 84%]
+test_*.py::test_pager_result_leq_page_size FAILED                        [ 84%]
+test_*.py::test_pager_returns_list PASSED                                [ 84%]
+test_*.py::test_time_range_filter_subset PASSED                          [ 84%]
+test_*.py::test_time_range_filter_within_range PASSED                    [ 84%]
+test_*.py::test_time_range_filter_invalid_range_empty PASSED             [ 84%]
+test_*.py::test_tensor_slice_pad_output_length FAILED                    [ 84%]
+test_*.py::test_tensor_slice_pad_truncated FAILED                        [ 84%]
+test_*.py::test_tensor_slice_pad_padded FAILED                           [ 84%]
+test_*.py::test_cluster_rebalance_mismatched_raises PASSED               [ 85%]
+test_*.py::test_cluster_rebalance_output_length PASSED                   [ 85%]
+test_*.py::test_cluster_rebalance_sum_preserved PASSED                   [ 85%]
+test_*.py::test_ttl_snapshot_returns_dict PASSED                         [ 85%]
+test_*.py::test_ttl_snapshot_no_expired PASSED                           [ 85%]
+test_*.py::test_txn_dedup_no_duplicates FAILED                           [ 85%]
+test_*.py::test_txn_dedup_all_unique_preserved PASSED                    [ 85%]
+test_*.py::test_dataloader_empty_shards PASSED                           [ 85%]
+test_*.py::test_dataloader_output_length_sum FAILED                      [ 85%]
+test_*.py::test_token_expiry_returns_bool PASSED                         [ 85%]
+test_*.py::test_token_expiry_expired_false PASSED                        [ 85%]
+test_*.py::test_token_expiry_valid_true PASSED                           [ 85%]
+test_*.py::test_rent_splitter_empty_ratios_raises PASSED                 [ 86%]
+test_*.py::test_rent_splitter_invalid_ratio_sum_raises PASSED            [ 86%]
+test_*.py::test_rent_splitter_negative_amount_raises PASSED              [ 86%]
+test_*.py::test_rent_splitter_conservation PASSED                        [ 86%]
+test_*.py::test_rent_splitter_fee_applied FAILED                         [ 86%]
+test_*.py::test_rent_splitter_output_length PASSED                       [ 86%]
+test_*.py::test_fee_splitter_invalid_ratio_sum_raises PASSED             [ 86%]
+test_*.py::test_fee_splitter_fee_applied FAILED                          [ 86%]
+test_*.py::test_reserve_band_invalid_window PASSED                       [ 86%]
+test_*.py::test_reserve_band_returns_tuple PASSED                        [ 86%]
+test_*.py::test_reserve_band_touching PASSED                             [ 86%]
+test_*.py::test_reserve_lane_invalid_window PASSED                       [ 86%]
+test_*.py::test_reserve_lane_returns_tuple PASSED                        [ 87%]
+test_*.py::test_reserve_lane_touching PASSED                             [ 87%]
+test_*.py::test_reserve_slot_invalid_window PASSED                       [ 87%]
+test_*.py::test_reserve_slot_returns_tuple PASSED                        [ 87%]
+test_*.py::test_reserve_slot_touching PASSED                             [ 87%]
+test_*.py::test_smooth_clicks_output_length PASSED                       [ 87%]
+test_*.py::test_smooth_clicks_returns_numeric PASSED                     [ 87%]
+test_*.py::test_smooth_cpu_output_length PASSED                          [ 87%]
+test_*.py::test_smooth_cpu_returns_numeric PASSED                        [ 87%]
+test_*.py::test_smooth_pressure_output_length PASSED                     [ 87%]
+test_*.py::test_smooth_pressure_returns_numeric PASSED                   [ 87%]
+test_*.py::test_smooth_throughput_output_length FAILED                   [ 88%]
+test_*.py::test_smooth_throughput_returns_numeric FAILED                 [ 88%]
+test_*.py::test_model_confidence_clamp_output_length PASSED              [ 88%]
+test_*.py::test_model_confidence_clamp_returns_numeric PASSED            [ 88%]
+test_*.py::test_prices_stream_length PASSED                              [ 88%]
+test_*.py::test_prices_stream_sorted PASSED                              [ 88%]
+test_*.py::test_signals_stream_length PASSED                             [ 88%]
+test_*.py::test_signals_stream_sorted PASSED                             [ 88%]
+test_*.py::test_tiers_stream_length PASSED                               [ 88%]
+test_*.py::test_tiers_stream_sorted PASSED                               [ 88%]
+test_*.py::test_timestamps_stream_length PASSED                          [ 88%]
+test_*.py::test_timestamps_stream_sorted PASSED                          [ 88%]
+test_*.py::test_versions_stream_length PASSED                            [ 89%]
+test_*.py::test_versions_stream_sorted PASSED                            [ 89%]
+test_*.py::test_stream_joiner_length PASSED                              [ 89%]
+test_*.py::test_stream_joiner_sorted PASSED                              [ 89%]
+test_*.py::test_invoice_merge_stream_length PASSED                       [ 89%]
+test_*.py::test_invoice_merge_stream_sorted PASSED                       [ 89%]
+test_*.py::test_bandwidth_apportion_invalid_weights PASSED               [ 89%]
+test_*.py::test_bandwidth_apportion_negative_total PASSED                [ 89%]
+test_*.py::test_bandwidth_apportion_output_length PASSED                 [ 89%]
+test_*.py::test_bandwidth_apportion_each_nonneg PASSED                   [ 89%]
+test_*.py::test_bandwidth_apportion_sum_leq_total PASSED                 [ 89%]
+test_*.py::test_bandwidth_apportion_equal_weights PASSED                 [ 89%]
+test_*.py::test_coupons_apportion_invalid_weights PASSED                 [ 90%]
+test_*.py::test_coupons_apportion_negative_total PASSED                  [ 90%]
+test_*.py::test_coupons_apportion_output_length PASSED                   [ 90%]
+test_*.py::test_coupons_apportion_each_nonneg PASSED                     [ 90%]
+test_*.py::test_coupons_apportion_sum_leq_total PASSED                   [ 90%]
+test_*.py::test_coupons_apportion_equal_weights PASSED                   [ 90%]
+test_*.py::test_scores_apportion_invalid_weights PASSED                  [ 90%]
+test_*.py::test_scores_apportion_negative_total PASSED                   [ 90%]
+test_*.py::test_scores_apportion_output_length PASSED                    [ 90%]
+test_*.py::test_scores_apportion_each_nonneg PASSED                      [ 90%]
+test_*.py::test_scores_apportion_sum_leq_total PASSED                    [ 90%]
+test_*.py::test_scores_apportion_equal_weights PASSED                    [ 91%]
+test_*.py::test_shares_apportion_invalid_weights PASSED                  [ 91%]
+test_*.py::test_shares_apportion_negative_total PASSED                   [ 91%]
+test_*.py::test_shares_apportion_output_length PASSED                    [ 91%]
+test_*.py::test_shares_apportion_each_nonneg PASSED                      [ 91%]
+test_*.py::test_shares_apportion_sum_leq_total PASSED                    [ 91%]
+test_*.py::test_shares_apportion_equal_weights PASSED                    [ 91%]
+test_*.py::test_slots_apportion_invalid_weights PASSED                   [ 91%]
+test_*.py::test_slots_apportion_negative_total PASSED                    [ 91%]
+test_*.py::test_slots_apportion_output_length PASSED                     [ 91%]
+test_*.py::test_slots_apportion_each_nonneg PASSED                       [ 91%]
+test_*.py::test_slots_apportion_sum_leq_total PASSED                     [ 91%]
+test_*.py::test_slots_apportion_equal_weights PASSED                     [ 92%]
+test_*.py::test_votes_apportion_invalid_weights PASSED                   [ 92%]
+test_*.py::test_votes_apportion_negative_total PASSED                    [ 92%]
+test_*.py::test_votes_apportion_output_length PASSED                     [ 92%]
+test_*.py::test_votes_apportion_each_nonneg PASSED                       [ 92%]
+test_*.py::test_votes_apportion_sum_leq_total PASSED                     [ 92%]
+test_*.py::test_votes_apportion_equal_weights PASSED                     [ 92%]
+test_*.py::test_log_sampling_invalid_rate_raises PASSED                  [ 92%]
+test_*.py::test_log_sampling_rate_zero_deterministic PASSED              [ 92%]
+test_*.py::test_log_sampling_rate_one_deterministic PASSED               [ 92%]
+test_*.py::test_log_sampling_deterministic PASSED                        [ 92%]
+test_*.py::test_job_queue_negative_max_raises PASSED                     [ 92%]
+test_*.py::test_job_queue_returns_bool PASSED                            [ 93%]
+test_*.py::test_job_queue_at_capacity_false FAILED                       [ 93%]
+test_*.py::test_job_queue_under_capacity_true PASSED                     [ 93%]
+test_*.py::test_storage_quota_split_invalid_raises PASSED                [ 93%]
+test_*.py::test_storage_quota_split_sum_leq_total PASSED                 [ 93%]
+test_*.py::test_probability_rebalance_mismatched_raises PASSED           [ 93%]
+test_*.py::test_probability_rebalance_empty_raises PASSED                [ 93%]
+test_*.py::test_probability_rebalance_output_length PASSED               [ 93%]
+test_*.py::test_probability_rebalance_damping_zero PASSED                [ 93%]
+test_*.py::test_probability_rebalance_damping_one PASSED                 [ 93%]
+test_*.py::test_probability_rebalance_interpolates PASSED                [ 93%]
+test_*.py::test_probability_rebalance_output_is_list PASSED              [ 94%]
+test_*.py::test_cacheline_expiry_missing_none PASSED                     [ 94%]
+test_*.py::test_cacheline_expiry_expired_none PASSED                     [ 94%]
+test_*.py::test_cacheline_expiry_at_expiry_none PASSED                   [ 94%]
+test_*.py::test_cacheline_expiry_valid_returns_value PASSED              [ 94%]
+test_*.py::test_cacheline_expiry_never_returns_expired PASSED            [ 94%]
+test_*.py::test_cacheline_expiry_idempotent PASSED                       [ 94%]
+test_*.py::test_cacheline_refresh_missing_none PASSED                    [ 94%]
+test_*.py::test_cacheline_refresh_expired_none PASSED                    [ 94%]
+test_*.py::test_cacheline_refresh_at_expiry_none PASSED                  [ 94%]
+test_*.py::test_cacheline_refresh_valid_returns_value PASSED             [ 94%]
+test_*.py::test_cacheline_refresh_never_returns_expired PASSED           [ 94%]
+test_*.py::test_cacheline_refresh_idempotent PASSED                      [ 95%]
+test_*.py::test_quote_memo_missing_none PASSED                           [ 95%]
+test_*.py::test_quote_memo_expired_none PASSED                           [ 95%]
+test_*.py::test_quote_memo_at_expiry_none PASSED                         [ 95%]
+test_*.py::test_quote_memo_valid_returns_value PASSED                    [ 95%]
+test_*.py::test_quote_memo_never_returns_expired PASSED                  [ 95%]
+test_*.py::test_quote_memo_idempotent PASSED                             [ 95%]
+test_*.py::test_summary_memo_missing_none PASSED                         [ 95%]
+test_*.py::test_summary_memo_expired_none PASSED                         [ 95%]
+test_*.py::test_summary_memo_at_expiry_none PASSED                       [ 95%]
+test_*.py::test_summary_memo_valid_returns_value PASSED                  [ 95%]
+test_*.py::test_summary_memo_never_returns_expired PASSED                [ 95%]
+test_*.py::test_summary_memo_idempotent PASSED                           [ 96%]
+test_*.py::test_estimate_reliability_returns_numeric PASSED              [ 96%]
+test_*.py::test_estimate_reliability_output_length PASSED                [ 96%]
+test_*.py::test_estimate_reliability_invalid_raises PASSED               [ 96%]
+test_*.py::test_estimate_supply_returns_numeric PASSED                   [ 96%]
+test_*.py::test_estimate_supply_output_length PASSED                     [ 96%]
+test_*.py::test_estimate_supply_invalid_raises PASSED                    [ 96%]
+test_*.py::test_estimate_temperature_returns_numeric PASSED              [ 96%]
+test_*.py::test_estimate_temperature_output_length PASSED                [ 96%]
+test_*.py::test_estimate_temperature_invalid_raises PASSED               [ 96%]
+test_*.py::test_shift_demand_returns_numeric PASSED                      [ 96%]
+test_*.py::test_shift_demand_output_length PASSED                        [ 97%]
+test_*.py::test_shift_demand_invalid_raises PASSED                       [ 97%]
+test_*.py::test_shift_feature_returns_numeric PASSED                     [ 97%]
+test_*.py::test_shift_feature_output_length PASSED                       [ 97%]
+test_*.py::test_shift_feature_invalid_raises PASSED                      [ 97%]
+test_*.py::test_shift_risk_returns_numeric PASSED                        [ 97%]
+test_*.py::test_shift_risk_output_length PASSED                          [ 97%]
+test_*.py::test_shift_risk_invalid_raises PASSED                         [ 97%]
+test_*.py::test_shift_traffic_returns_numeric PASSED                     [ 97%]
+test_*.py::test_shift_traffic_output_length PASSED                       [ 97%]
+test_*.py::test_shift_traffic_invalid_raises PASSED                      [ 97%]
+test_*.py::test_shift_trust_returns_numeric PASSED                       [ 97%]
+test_*.py::test_shift_trust_output_length PASSED                         [ 98%]
+test_*.py::test_shift_trust_invalid_raises PASSED                        [ 98%]
+test_*.py::test_shift_weight_returns_numeric PASSED                      [ 98%]
+test_*.py::test_shift_weight_output_length PASSED                        [ 98%]
+test_*.py::test_shift_weight_invalid_raises PASSED                       [ 98%]
+test_*.py::test_batch_rate_empty_ts_allowed PASSED                       [ 98%]
+test_*.py::test_batch_rate_returns_two_tuple PASSED                      [ 98%]
+test_*.py::test_batch_rate_first_is_bool PASSED                          [ 98%]
+test_*.py::test_batch_rate_remaining_nonneg PASSED                       [ 98%]
+test_*.py::test_checkout_rate_empty_ts_allowed PASSED                    [ 98%]
+test_*.py::test_checkout_rate_returns_two_tuple PASSED                   [ 98%]
+test_*.py::test_checkout_rate_first_is_bool PASSED                       [ 98%]
+test_*.py::test_checkout_rate_remaining_nonneg PASSED                    [ 99%]
+test_*.py::test_download_rate_empty_ts_allowed PASSED                    [ 99%]
+test_*.py::test_download_rate_returns_two_tuple PASSED                   [ 99%]
+test_*.py::test_download_rate_first_is_bool PASSED                       [ 99%]
+test_*.py::test_download_rate_remaining_nonneg PASSED                    [ 99%]
+test_*.py::test_payment_split_rebate_empty_ratios_raises PASSED          [ 99%]
+test_*.py::test_payment_split_rebate_negative_amount_raises PASSED       [ 99%]
+test_*.py::test_payment_split_rebate_invalid_ratio_sum_raises PASSED     [ 99%]
+test_*.py::test_payment_split_rebate_output_length PASSED                [ 99%]
+test_*.py::test_payment_split_rebate_conservation_no_fee PASSED          [ 99%]
+test_*.py::test_payment_split_rebate_nonneg_shares PASSED                [ 99%]
+test_*.py::test_payment_split_rebate_fee_deducted PASSED                 [100%]
+
+=================================== FAILURES ===================================
+___________________ test_backlog_rolling_avg_result_is_mean ____________________
+
+    @given(_nonempty_vals, _window_int)
+>   def test_result_is_mean(values, w):
+
+test_*.py:624: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+values = [1.0], w = 2
+
+    @given(_nonempty_vals, _window_int)
+    def test_result_is_mean(values, w):
+        result = _call(values, w)
+        if result is not None:
+            window_vals = values[-w:]
+            expected = sum(window_vals) / len(window_vals)
+>           assert abs(result - expected) < 1e-6
+E           assert 0.5 < 1e-06
+E            +  where 0.5 = abs((0.5 - 1.0))
+E           Falsifying example: test_result_is_mean(
+E               values=[1.0],
+E               w=2,
+E           )
+
+test_*.py:629: AssertionError
+___________________ test_backlog_rolling_avg_constant_series ___________________
+
+    @given(st.floats(min_value=-100.0, max_value=100.0, allow_nan=False, allow_infinity=False),
+>          st.integers(min_value=1, max_value=10), _window_int)
+
+test_*.py:649: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+c = 1.0, n = 1, w = 2
+
+    @given(st.floats(min_value=-100.0, max_value=100.0, allow_nan=False, allow_infinity=False),
+           st.integers(min_value=1, max_value=10), _window_int)
+    def test_constant_series(c, n, w):
+        values = [c] * n
+        result = _call(values, w)
+        if result is not None:
+>           assert abs(result - c) < 1e-6
+E           assert 0.5 < 1e-06
+E            +  where 0.5 = abs((0.5 - 1.0))
+E           Falsifying example: test_constant_series(
+E               c=1.0,
+E               n=1,
+E               w=2,
+E           )
+
+test_*.py:654: AssertionError
+____________________ test_energy_window_avg_result_is_mean _____________________
+
+    @given(_nonempty_vals, _window_int)
+>   def test_result_is_mean(values, w):
+
+test_*.py:624: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+values = [1.0], w = 2
+
+    @given(_nonempty_vals, _window_int)
+    def test_result_is_mean(values, w):
+        result = _call(values, w)
+        if result is not None:
+            window_vals = values[-w:]
+            expected = sum(window_vals) / len(window_vals)
+>           assert abs(result - expected) < 1e-6
+E           assert 0.5 < 1e-06
+E            +  where 0.5 = abs((0.5 - 1.0))
+E           Falsifying example: test_result_is_mean(
+E               values=[1.0],
+E               w=2,
+E           )
+
+test_*.py:629: AssertionError
+____________________ test_energy_window_avg_constant_series ____________________
+
+    @given(st.floats(min_value=-100.0, max_value=100.0, allow_nan=False, allow_infinity=False),
+>          st.integers(min_value=1, max_value=10), _window_int)
+
+test_*.py:649: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+c = 1.0, n = 1, w = 2
+
+    @given(st.floats(min_value=-100.0, max_value=100.0, allow_nan=False, allow_infinity=False),
+           st.integers(min_value=1, max_value=10), _window_int)
+    def test_constant_series(c, n, w):
+        values = [c] * n
+        result = _call(values, w)
+        if result is not None:
+>           assert abs(result - c) < 1e-6
+E           assert 0.5 < 1e-06
+E            +  where 0.5 = abs((0.5 - 1.0))
+E           Falsifying example: test_constant_series(
+E               c=1.0,
+E               n=1,
+E               w=2,
+E           )
+
+test_*.py:654: AssertionError
+_____________________ test_fuel_moving_mean_result_is_mean _____________________
+
+    @given(_nonempty_vals, _window_int)
+>   def test_result_is_mean(values, w):
+
+test_*.py:624: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+values = [1.0], w = 2
+
+    @given(_nonempty_vals, _window_int)
+    def test_result_is_mean(values, w):
+        result = _call(values, w)
+        if result is not None:
+            window_vals = values[-w:]
+            expected = sum(window_vals) / len(window_vals)
+>           assert abs(result - expected) < 1e-6
+E           assert 0.5 < 1e-06
+E            +  where 0.5 = abs((0.5 - 1.0))
+E           Falsifying example: test_result_is_mean(
+E               values=[1.0],
+E               w=2,
+E           )
+
+test_*.py:629: AssertionError
+____________________ test_fuel_moving_mean_constant_series _____________________
+
+    @given(st.floats(min_value=-100.0, max_value=100.0, allow_nan=False, allow_infinity=False),
+>          st.integers(min_value=1, max_value=10), _window_int)
+
+test_*.py:649: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+c = 1.0, n = 1, w = 2
+
+    @given(st.floats(min_value=-100.0, max_value=100.0, allow_nan=False, allow_infinity=False),
+           st.integers(min_value=1, max_value=10), _window_int)
+    def test_constant_series(c, n, w):
+        values = [c] * n
+        result = _call(values, w)
+        if result is not None:
+>           assert abs(result - c) < 1e-6
+E           assert 0.5 < 1e-06
+E            +  where 0.5 = abs((0.5 - 1.0))
+E           Falsifying example: test_constant_series(
+E               c=1.0,
+E               n=1,
+E               w=2,
+E           )
+
+test_*.py:654: AssertionError
+___________________ test_latency_rolling_avg_result_is_mean ____________________
+
+    @given(_nonempty_vals, _window_int)
+>   def test_result_is_mean(values, w):
+
+test_*.py:624: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+values = [1.0], w = 2
+
+    @given(_nonempty_vals, _window_int)
+    def test_result_is_mean(values, w):
+        result = _call(values, w)
+        if result is not None:
+            window_vals = values[-w:]
+            expected = sum(window_vals) / len(window_vals)
+>           assert abs(result - expected) < 1e-6
+E           assert 0.5 < 1e-06
+E            +  where 0.5 = abs((0.5 - 1.0))
+E           Falsifying example: test_result_is_mean(
+E               values=[1.0],
+E               w=2,
+E           )
+
+test_*.py:629: AssertionError
+___________________ test_latency_rolling_avg_constant_series ___________________
+
+    @given(st.floats(min_value=-100.0, max_value=100.0, allow_nan=False, allow_infinity=False),
+>          st.integers(min_value=1, max_value=10), _window_int)
+
+test_*.py:649: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+c = 1.0, n = 1, w = 2
+
+    @given(st.floats(min_value=-100.0, max_value=100.0, allow_nan=False, allow_infinity=False),
+           st.integers(min_value=1, max_value=10), _window_int)
+    def test_constant_series(c, n, w):
+        values = [c] * n
+        result = _call(values, w)
+        if result is not None:
+>           assert abs(result - c) < 1e-6
+E           assert 0.5 < 1e-06
+E            +  where 0.5 = abs((0.5 - 1.0))
+E           Falsifying example: test_constant_series(
+E               c=1.0,
+E               n=1,
+E               w=2,
+E           )
+
+test_*.py:654: AssertionError
+_____________________ test_load_rolling_avg_result_is_mean _____________________
+
+    @given(_nonempty_vals, _window_int)
+>   def test_result_is_mean(values, w):
+
+test_*.py:624: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+values = [1.0], w = 2
+
+    @given(_nonempty_vals, _window_int)
+    def test_result_is_mean(values, w):
+        result = _call(values, w)
+        if result is not None:
+            window_vals = values[-w:]
+            expected = sum(window_vals) / len(window_vals)
+>           assert abs(result - expected) < 1e-6
+E           assert 0.5 < 1e-06
+E            +  where 0.5 = abs((0.5 - 1.0))
+E           Falsifying example: test_result_is_mean(
+E               values=[1.0],
+E               w=2,
+E           )
+
+test_*.py:629: AssertionError
+____________________ test_load_rolling_avg_constant_series _____________________
+
+    @given(st.floats(min_value=-100.0, max_value=100.0, allow_nan=False, allow_infinity=False),
+>          st.integers(min_value=1, max_value=10), _window_int)
+
+test_*.py:649: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+c = 1.0, n = 1, w = 2
+
+    @given(st.floats(min_value=-100.0, max_value=100.0, allow_nan=False, allow_infinity=False),
+           st.integers(min_value=1, max_value=10), _window_int)
+    def test_constant_series(c, n, w):
+        values = [c] * n
+        result = _call(values, w)
+        if result is not None:
+>           assert abs(result - c) < 1e-6
+E           assert 0.5 < 1e-06
+E            +  where 0.5 = abs((0.5 - 1.0))
+E           Falsifying example: test_constant_series(
+E               c=1.0,
+E               n=1,
+E               w=2,
+E           )
+
+test_*.py:654: AssertionError
+____________________ test_memory_moving_mean_result_is_mean ____________________
+
+    @given(_nonempty_vals, _window_int)
+>   def test_result_is_mean(values, w):
+
+test_*.py:624: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+values = [1.0], w = 2
+
+    @given(_nonempty_vals, _window_int)
+    def test_result_is_mean(values, w):
+        result = _call(values, w)
+        if result is not None:
+            window_vals = values[-w:]
+            expected = sum(window_vals) / len(window_vals)
+>           assert abs(result - expected) < 1e-6
+E           assert 0.5 < 1e-06
+E            +  where 0.5 = abs((0.5 - 1.0))
+E           Falsifying example: test_result_is_mean(
+E               values=[1.0],
+E               w=2,
+E           )
+
+test_*.py:629: AssertionError
+___________________ test_memory_moving_mean_constant_series ____________________
+
+    @given(st.floats(min_value=-100.0, max_value=100.0, allow_nan=False, allow_infinity=False),
+>          st.integers(min_value=1, max_value=10), _window_int)
+
+test_*.py:649: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+c = 1.0, n = 1, w = 2
+
+    @given(st.floats(min_value=-100.0, max_value=100.0, allow_nan=False, allow_infinity=False),
+           st.integers(min_value=1, max_value=10), _window_int)
+    def test_constant_series(c, n, w):
+        values = [c] * n
+        result = _call(values, w)
+        if result is not None:
+>           assert abs(result - c) < 1e-6
+E           assert 0.5 < 1e-06
+E            +  where 0.5 = abs((0.5 - 1.0))
+E           Falsifying example: test_constant_series(
+E               c=1.0,
+E               n=1,
+E               w=2,
+E           )
+
+test_*.py:654: AssertionError
+____________________ test_metric_rolling_avg_result_is_mean ____________________
+
+    @given(_nonempty_vals, _window_int)
+>   def test_result_is_mean(values, w):
+
+test_*.py:624: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+values = [1.0], w = 2
+
+    @given(_nonempty_vals, _window_int)
+    def test_result_is_mean(values, w):
+        result = _call(values, w)
+        if result is not None:
+            window_vals = values[-w:]
+            expected = sum(window_vals) / len(window_vals)
+>           assert abs(result - expected) < 1e-6
+E           assert 0.5 < 1e-06
+E            +  where 0.5 = abs((0.5 - 1.0))
+E           Falsifying example: test_result_is_mean(
+E               values=[1.0],
+E               w=2,
+E           )
+
+test_*.py:629: AssertionError
+___________________ test_metric_rolling_avg_constant_series ____________________
+
+    @given(st.floats(min_value=-100.0, max_value=100.0, allow_nan=False, allow_infinity=False),
+>          st.integers(min_value=1, max_value=10), _window_int)
+
+test_*.py:649: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+c = 1.0, n = 1, w = 2
+
+    @given(st.floats(min_value=-100.0, max_value=100.0, allow_nan=False, allow_infinity=False),
+           st.integers(min_value=1, max_value=10), _window_int)
+    def test_constant_series(c, n, w):
+        values = [c] * n
+        result = _call(values, w)
+        if result is not None:
+>           assert abs(result - c) < 1e-6
+E           assert 0.5 < 1e-06
+E            +  where 0.5 = abs((0.5 - 1.0))
+E           Falsifying example: test_constant_series(
+E               c=1.0,
+E               n=1,
+E               w=2,
+E           )
+
+test_*.py:654: AssertionError
+____________________ test_packets_window_avg_result_is_mean ____________________
+
+    @given(_nonempty_vals, _window_int)
+>   def test_result_is_mean(values, w):
+
+test_*.py:624: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+values = [1.0], w = 2
+
+    @given(_nonempty_vals, _window_int)
+    def test_result_is_mean(values, w):
+        result = _call(values, w)
+        if result is not None:
+            window_vals = values[-w:]
+            expected = sum(window_vals) / len(window_vals)
+>           assert abs(result - expected) < 1e-6
+E           assert 0.5 < 1e-06
+E            +  where 0.5 = abs((0.5 - 1.0))
+E           Falsifying example: test_result_is_mean(
+E               values=[1.0],
+E               w=2,
+E           )
+
+test_*.py:629: AssertionError
+___________________ test_packets_window_avg_constant_series ____________________
+
+    @given(st.floats(min_value=-100.0, max_value=100.0, allow_nan=False, allow_infinity=False),
+>          st.integers(min_value=1, max_value=10), _window_int)
+
+test_*.py:649: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+c = 1.0, n = 1, w = 2
+
+    @given(st.floats(min_value=-100.0, max_value=100.0, allow_nan=False, allow_infinity=False),
+           st.integers(min_value=1, max_value=10), _window_int)
+    def test_constant_series(c, n, w):
+        values = [c] * n
+        result = _call(values, w)
+        if result is not None:
+>           assert abs(result - c) < 1e-6
+E           assert 0.5 < 1e-06
+E            +  where 0.5 = abs((0.5 - 1.0))
+E           Falsifying example: test_constant_series(
+E               c=1.0,
+E               n=1,
+E               w=2,
+E           )
+
+test_*.py:654: AssertionError
+_____________________ test_queue_window_avg_result_is_mean _____________________
+
+    @given(_nonempty_vals, _window_int)
+>   def test_result_is_mean(values, w):
+
+test_*.py:624: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+values = [1.0], w = 2
+
+    @given(_nonempty_vals, _window_int)
+    def test_result_is_mean(values, w):
+        result = _call(values, w)
+        if result is not None:
+            window_vals = values[-w:]
+            expected = sum(window_vals) / len(window_vals)
+>           assert abs(result - expected) < 1e-6
+E           assert 0.5 < 1e-06
+E            +  where 0.5 = abs((0.5 - 1.0))
+E           Falsifying example: test_result_is_mean(
+E               values=[1.0],
+E               w=2,
+E           )
+
+test_*.py:629: AssertionError
+____________________ test_queue_window_avg_constant_series _____________________
+
+    @given(st.floats(min_value=-100.0, max_value=100.0, allow_nan=False, allow_infinity=False),
+>          st.integers(min_value=1, max_value=10), _window_int)
+
+test_*.py:649: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+c = 1.0, n = 1, w = 2
+
+    @given(st.floats(min_value=-100.0, max_value=100.0, allow_nan=False, allow_infinity=False),
+           st.integers(min_value=1, max_value=10), _window_int)
+    def test_constant_series(c, n, w):
+        values = [c] * n
+        result = _call(values, w)
+        if result is not None:
+>           assert abs(result - c) < 1e-6
+E           assert 0.5 < 1e-06
+E            +  where 0.5 = abs((0.5 - 1.0))
+E           Falsifying example: test_constant_series(
+E               c=1.0,
+E               n=1,
+E               w=2,
+E           )
+
+test_*.py:654: AssertionError
+_____________________ test_sales_window_avg_result_is_mean _____________________
+
+    @given(_nonempty_vals, _window_int)
+>   def test_result_is_mean(values, w):
+
+test_*.py:624: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+values = [1.0], w = 2
+
+    @given(_nonempty_vals, _window_int)
+    def test_result_is_mean(values, w):
+        result = _call(values, w)
+        if result is not None:
+            window_vals = values[-w:]
+            expected = sum(window_vals) / len(window_vals)
+>           assert abs(result - expected) < 1e-6
+E           assert 0.5 < 1e-06
+E            +  where 0.5 = abs((0.5 - 1.0))
+E           Falsifying example: test_result_is_mean(
+E               values=[1.0],
+E               w=2,
+E           )
+
+test_*.py:629: AssertionError
+____________________ test_sales_window_avg_constant_series _____________________
+
+    @given(st.floats(min_value=-100.0, max_value=100.0, allow_nan=False, allow_infinity=False),
+>          st.integers(min_value=1, max_value=10), _window_int)
+
+test_*.py:649: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+c = 1.0, n = 1, w = 2
+
+    @given(st.floats(min_value=-100.0, max_value=100.0, allow_nan=False, allow_infinity=False),
+           st.integers(min_value=1, max_value=10), _window_int)
+    def test_constant_series(c, n, w):
+        values = [c] * n
+        result = _call(values, w)
+        if result is not None:
+>           assert abs(result - c) < 1e-6
+E           assert 0.5 < 1e-06
+E            +  where 0.5 = abs((0.5 - 1.0))
+E           Falsifying example: test_constant_series(
+E               c=1.0,
+E               n=1,
+E               w=2,
+E           )
+
+test_*.py:654: AssertionError
+____________________ test_sensor_window_avg_result_is_mean _____________________
+
+    @given(_nonempty_vals, _window_int)
+>   def test_result_is_mean(values, w):
+
+test_*.py:624: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+values = [1.0], w = 2
+
+    @given(_nonempty_vals, _window_int)
+    def test_result_is_mean(values, w):
+        result = _call(values, w)
+        if result is not None:
+            window_vals = values[-w:]
+            expected = sum(window_vals) / len(window_vals)
+>           assert abs(result - expected) < 1e-6
+E           assert 0.5 < 1e-06
+E            +  where 0.5 = abs((0.5 - 1.0))
+E           Falsifying example: test_result_is_mean(
+E               values=[1.0],
+E               w=2,
+E           )
+
+test_*.py:629: AssertionError
+____________________ test_sensor_window_avg_constant_series ____________________
+
+    @given(st.floats(min_value=-100.0, max_value=100.0, allow_nan=False, allow_infinity=False),
+>          st.integers(min_value=1, max_value=10), _window_int)
+
+test_*.py:649: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+c = 1.0, n = 1, w = 2
+
+    @given(st.floats(min_value=-100.0, max_value=100.0, allow_nan=False, allow_infinity=False),
+           st.integers(min_value=1, max_value=10), _window_int)
+    def test_constant_series(c, n, w):
+        values = [c] * n
+        result = _call(values, w)
+        if result is not None:
+>           assert abs(result - c) < 1e-6
+E           assert 0.5 < 1e-06
+E            +  where 0.5 = abs((0.5 - 1.0))
+E           Falsifying example: test_constant_series(
+E               c=1.0,
+E               n=1,
+E               w=2,
+E           )
+
+test_*.py:654: AssertionError
+__________________ test_temperature_window_avg_result_is_mean __________________
+
+    @given(_nonempty_vals, _window_int)
+>   def test_result_is_mean(values, w):
+
+test_*.py:624: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+values = [1.0], w = 2
+
+    @given(_nonempty_vals, _window_int)
+    def test_result_is_mean(values, w):
+        result = _call(values, w)
+        if result is not None:
+            window_vals = values[-w:]
+            expected = sum(window_vals) / len(window_vals)
+>           assert abs(result - expected) < 1e-6
+E           assert 0.5 < 1e-06
+E            +  where 0.5 = abs((0.5 - 1.0))
+E           Falsifying example: test_result_is_mean(
+E               values=[1.0],
+E               w=2,
+E           )
+
+test_*.py:629: AssertionError
+_________________ test_temperature_window_avg_constant_series __________________
+
+    @given(st.floats(min_value=-100.0, max_value=100.0, allow_nan=False, allow_infinity=False),
+>          st.integers(min_value=1, max_value=10), _window_int)
+
+test_*.py:649: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+c = 1.0, n = 1, w = 2
+
+    @given(st.floats(min_value=-100.0, max_value=100.0, allow_nan=False, allow_infinity=False),
+           st.integers(min_value=1, max_value=10), _window_int)
+    def test_constant_series(c, n, w):
+        values = [c] * n
+        result = _call(values, w)
+        if result is not None:
+>           assert abs(result - c) < 1e-6
+E           assert 0.5 < 1e-06
+E            +  where 0.5 = abs((0.5 - 1.0))
+E           Falsifying example: test_constant_series(
+E               c=1.0,
+E               n=1,
+E               w=2,
+E           )
+
+test_*.py:654: AssertionError
+____________________ test_views_moving_mean_result_is_mean _____________________
+
+    @given(_nonempty_vals, _window_int)
+>   def test_result_is_mean(values, w):
+
+test_*.py:624: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+values = [1.0], w = 2
+
+    @given(_nonempty_vals, _window_int)
+    def test_result_is_mean(values, w):
+        result = _call(values, w)
+        if result is not None:
+            window_vals = values[-w:]
+            expected = sum(window_vals) / len(window_vals)
+>           assert abs(result - expected) < 1e-6
+E           assert 0.5 < 1e-06
+E            +  where 0.5 = abs((0.5 - 1.0))
+E           Falsifying example: test_result_is_mean(
+E               values=[1.0],
+E               w=2,
+E           )
+
+test_*.py:629: AssertionError
+____________________ test_views_moving_mean_constant_series ____________________
+
+    @given(st.floats(min_value=-100.0, max_value=100.0, allow_nan=False, allow_infinity=False),
+>          st.integers(min_value=1, max_value=10), _window_int)
+
+test_*.py:649: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+c = 1.0, n = 1, w = 2
+
+    @given(st.floats(min_value=-100.0, max_value=100.0, allow_nan=False, allow_infinity=False),
+           st.integers(min_value=1, max_value=10), _window_int)
+    def test_constant_series(c, n, w):
+        values = [c] * n
+        result = _call(values, w)
+        if result is not None:
+>           assert abs(result - c) < 1e-6
+E           assert 0.5 < 1e-06
+E            +  where 0.5 = abs((0.5 - 1.0))
+E           Falsifying example: test_constant_series(
+E               c=1.0,
+E               n=1,
+E               w=2,
+E           )
+
+test_*.py:654: AssertionError
+____________________ test_volume_moving_mean_result_is_mean ____________________
+
+    @given(_nonempty_vals, _window_int)
+>   def test_result_is_mean(values, w):
+
+test_*.py:624: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+values = [1.0], w = 2
+
+    @given(_nonempty_vals, _window_int)
+    def test_result_is_mean(values, w):
+        result = _call(values, w)
+        if result is not None:
+            window_vals = values[-w:]
+            expected = sum(window_vals) / len(window_vals)
+>           assert abs(result - expected) < 1e-6
+E           assert 0.5 < 1e-06
+E            +  where 0.5 = abs((0.5 - 1.0))
+E           Falsifying example: test_result_is_mean(
+E               values=[1.0],
+E               w=2,
+E           )
+
+test_*.py:629: AssertionError
+___________________ test_volume_moving_mean_constant_series ____________________
+
+    @given(st.floats(min_value=-100.0, max_value=100.0, allow_nan=False, allow_infinity=False),
+>          st.integers(min_value=1, max_value=10), _window_int)
+
+test_*.py:649: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+c = 1.0, n = 1, w = 2
+
+    @given(st.floats(min_value=-100.0, max_value=100.0, allow_nan=False, allow_infinity=False),
+           st.integers(min_value=1, max_value=10), _window_int)
+    def test_constant_series(c, n, w):
+        values = [c] * n
+        result = _call(values, w)
+        if result is not None:
+>           assert abs(result - c) < 1e-6
+E           assert 0.5 < 1e-06
+E            +  where 0.5 = abs((0.5 - 1.0))
+E           Falsifying example: test_constant_series(
+E               c=1.0,
+E               n=1,
+E               w=2,
+E           )
+
+test_*.py:654: AssertionError
+___________________ test_embedding_lookup_cache_expired_none ___________________
+
+    @given(_key_st, _val_st, _ttl_st)
+>   def test_expired_none(key, val, ttl):
+
+test_*.py:815: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+key = 'a', val = 0, ttl = 1.0
+
+    @given(_key_st, _val_st, _ttl_st)
+    def test_expired_none(key, val, ttl):
+        entries = {key: (val, ttl)}
+        result = func(entries, key, now=ttl + 1.0)
+>       assert result is None
+E       assert 0 is None
+E       Falsifying example: test_expired_none(
+E           # The test always failed when commented parts were varied together.
+E           key='a',  # or any other generated value
+E           val=0,  # or any other generated value
+E           ttl=1.0,  # or any other generated value
+E       )
+
+test_*.py:818: AssertionError
+_________________ test_reservation_overlap_check_empty_accepts _________________
+
+    @given(_valid_slot)
+>   def test_empty_always_accepts(slot):
+
+test_*.py:880: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+slot = (0.0, 1.0)
+
+    @given(_valid_slot)
+    def test_empty_always_accepts(slot):
+        result = func([], slot)
+>       assert _booking_allowed(result) is True
+E       assert False is True
+E        +  where False = <function _make_booking_tests.<locals>._booking_allowed at 0x10df93e20>(False)
+E       Falsifying example: test_empty_always_accepts(
+E           slot=(0.0, 1.0),  # or any other generated value
+E       )
+
+test_*.py:882: AssertionError
+_________________ test_reservation_overlap_check_overlap_false _________________
+
+    @given(_valid_slot)
+>   def test_overlap_returns_false(slot):
+
+test_*.py:897: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+slot = (0.0, 1.0)
+
+    @given(_valid_slot)
+    def test_overlap_returns_false(slot):
+        result = func([], slot)
+>       assert _booking_allowed(result) is True
+E       assert False is True
+E        +  where False = <function _make_booking_tests.<locals>._booking_allowed at 0x10df93e20>(False)
+E       Falsifying example: test_overlap_returns_false(
+E           slot=(0.0, 1.0),  # or any other generated value
+E       )
+
+test_*.py:899: AssertionError
+________________ test_audit_window_filter_results_within_window ________________
+
+    @given(_timestamps, _now_st, _window_st)
+>   def test_results_within_window(ts, now, window):
+
+test_*.py:1203: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+ts = [0.0], now = 1000.0, window = 1000.0
+
+    @given(_timestamps, _now_st, _window_st)
+    def test_results_within_window(ts, now, window):
+        result = _call_func(ts, now, window)
+        if not _returns_scalar:
+>           assert all(t > now - window for t in result)
+E           assert False
+E            +  where False = all(<generator object _make_window_filter_tests.<locals>.test_results_within_window.<locals>.<genexpr> at 0x10f3f3140>)
+E           Falsifying example: test_results_within_window(
+E               ts=[0.0],
+E               now=1000.0,
+E               window=1000.0,
+E           )
+
+test_*.py:1206: AssertionError
+___________________ test_file_chunk_stitch_contains_all_data ___________________
+
+    @pytest.mark.skipif(not _fcs, reason="file_chunk_stitch not found")
+>   @given(_byte_chunks)
+
+test_*.py:1343: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+chunks = [(0, b'\x00')]
+
+    @pytest.mark.skipif(not _fcs, reason="file_chunk_stitch not found")
+    @given(_byte_chunks)
+    def test_file_chunk_stitch_contains_all_data(chunks):
+        result = file_chunk_stitch(chunks)
+        # Sort by index to get expected order, then check each chunk's data is present
+        for _, data in sorted(chunks):
+            if data:
+>               assert data in result
+E               AssertionError: assert b'\x00' in b''
+E               Falsifying example: test_file_chunk_stitch_contains_all_data(
+E                   chunks=[(0, b'\x00')],
+E               )
+
+test_*.py:1349: AssertionError
+____________________ test_file_chunk_stitch_sorted_by_index ____________________
+
+    @pytest.mark.skipif(not _fcs, reason="file_chunk_stitch not found")
+    def test_file_chunk_stitch_sorted_by_index():
+>       assert file_chunk_stitch([(2, b"c"), (1, b"ab")]) == b"abc"
+E       AssertionError: assert b'ab' == b'abc'
+E         
+E         Full diff:
+E         - b'abc'
+E         ?     -
+E         + b'ab'
+
+test_*.py:1353: AssertionError
+____________________ test_kv_snapshot_returns_correct_value ____________________
+
+    @pytest.mark.skipif(not _kvsr, reason="kv_snapshot_reader not found")
+>   @given(st.lists(st.tuples(st.text(min_size=1, max_size=5), st.integers()), max_size=10),
+           st.text(min_size=1, max_size=5),
+           st.integers())
+
+test_*.py:1470: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+snapshot = [('0', 0), ('/', 0)], key = '/', default = 1
+
+    @pytest.mark.skipif(not _kvsr, reason="kv_snapshot_reader not found")
+    @given(st.lists(st.tuples(st.text(min_size=1, max_size=5), st.integers()), max_size=10),
+           st.text(min_size=1, max_size=5),
+           st.integers())
+    def test_kv_snapshot_returns_correct_value(snapshot, key, default):
+        result = kv_snapshot_reader(snapshot, key, default=default)
+        found_vals = [v for k, v in snapshot if k == key]
+        if found_vals:
+            # FIX: result should be one of the found values (first match)
+>           assert result in found_vals
+E           assert 1 in [0]
+E           Falsifying example: test_kv_snapshot_returns_correct_value(
+E               snapshot=[('0', 0), ('/', 0)],
+E               key='/',
+E               default=1,
+E           )
+
+test_*.py:1478: AssertionError
+_________________________ test_ledger_debit_decreases __________________________
+
+    @pytest.mark.skipif(not _lbr, reason="ledger_balance_rollup not found")
+>   @given(st.floats(min_value=0.0, max_value=1e6, allow_nan=False, allow_infinity=False))
+
+test_*.py:1523: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+amount = 1.0
+
+    @pytest.mark.skipif(not _lbr, reason="ledger_balance_rollup not found")
+    @given(st.floats(min_value=0.0, max_value=1e6, allow_nan=False, allow_infinity=False))
+    def test_ledger_debit_decreases(amount):
+        credit_only = ledger_balance_rollup([(amount, "credit")])
+        with_debit = ledger_balance_rollup([(amount, "credit"), (amount, "debit")])
+>       assert with_debit <= credit_only + 1e-6
+E       assert 2.0 <= (1.0 + 1e-06)
+E       Falsifying example: test_ledger_debit_decreases(
+E           amount=1.0,
+E       )
+
+test_*.py:1527: AssertionError
+_______________________ test_replica_sync_output_length ________________________
+
+    @pytest.mark.skipif(not _rso, reason="replica_sync_offsets not found")
+>   @given(st.lists(st.integers(min_value=0, max_value=1000), min_size=0, max_size=20))
+
+test_*.py:1828: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+offsets = [0]
+
+    @pytest.mark.skipif(not _rso, reason="replica_sync_offsets not found")
+    @given(st.lists(st.integers(min_value=0, max_value=1000), min_size=0, max_size=20))
+    def test_replica_sync_output_length(offsets):
+        result = _rso_call(offsets)
+>       assert len(result) == len(offsets)
+E       assert 0 == 1
+E        +  where 0 = len([])
+E        +  and   1 = len([0])
+E       Falsifying example: test_replica_sync_output_length(
+E           offsets=[0],
+E       )
+
+test_*.py:1831: AssertionError
+_______________________ test_pager_result_leq_page_size ________________________
+
+    @pytest.mark.skipif(not _srp, reason="search_result_pager not found")
+>   @given(st.lists(st.integers(), max_size=50), _pos_ints, _pos_ints)
+
+test_*.py:1856: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+results = [0, 0], page = 1, page_size = 1
+
+    @pytest.mark.skipif(not _srp, reason="search_result_pager not found")
+    @given(st.lists(st.integers(), max_size=50), _pos_ints, _pos_ints)
+    def test_pager_result_leq_page_size(results, page, page_size):
+        # FIX: page and page_size are both >= 1 from _pos_ints; safe to call directly
+        result = search_result_pager(results, page=page, page_size=page_size)
+>       assert len(result) <= page_size
+E       assert 2 <= 1
+E        +  where 2 = len([0, 0])
+E       Falsifying example: test_pager_result_leq_page_size(
+E           results=[0, 0],
+E           page=1,
+E           page_size=1,
+E       )
+
+test_*.py:1860: AssertionError
+_____________________ test_tensor_slice_pad_output_length ______________________
+
+    @pytest.mark.skipif(not _tsp, reason="tensor_slice_pad not found")
+>   @given(st.lists(st.floats(allow_nan=False, allow_infinity=False), max_size=50), _pos_ints)
+
+test_*.py:1923: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+tensor = [], n = 1
+
+    @pytest.mark.skipif(not _tsp, reason="tensor_slice_pad not found")
+    @given(st.lists(st.floats(allow_nan=False, allow_infinity=False), max_size=50), _pos_ints)
+    def test_tensor_slice_pad_output_length(tensor, n):
+        result = _tsp_call(tensor, n)
+>       assert len(result) == n
+E       assert 2 == 1
+E        +  where 2 = len([0, 0])
+E       Falsifying example: test_tensor_slice_pad_output_length(
+E           tensor=[],
+E           n=1,
+E       )
+
+test_*.py:1926: AssertionError
+_______________________ test_tensor_slice_pad_truncated ________________________
+
+    @pytest.mark.skipif(not _tsp, reason="tensor_slice_pad not found")
+>   @given(st.lists(st.floats(allow_nan=False, allow_infinity=False), min_size=1, max_size=50))
+
+test_*.py:1929: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+tensor = [0.0, 0.0]
+
+    @pytest.mark.skipif(not _tsp, reason="tensor_slice_pad not found")
+    @given(st.lists(st.floats(allow_nan=False, allow_infinity=False), min_size=1, max_size=50))
+    def test_tensor_slice_pad_truncated(tensor):
+        n = len(tensor) - 1
+        assume(n >= 1)
+        result = _tsp_call(tensor, n)
+>       assert len(result) == n
+E       assert 2 == 1
+E        +  where 2 = len([0.0, 0])
+E       Falsifying example: test_tensor_slice_pad_truncated(
+E           tensor=[0.0, 0.0],
+E       )
+
+test_*.py:1934: AssertionError
+_________________________ test_tensor_slice_pad_padded _________________________
+
+    @pytest.mark.skipif(not _tsp, reason="tensor_slice_pad not found")
+>   @given(st.lists(st.floats(allow_nan=False, allow_infinity=False), max_size=10))
+
+test_*.py:1937: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+tensor = []
+
+    @pytest.mark.skipif(not _tsp, reason="tensor_slice_pad not found")
+    @given(st.lists(st.floats(allow_nan=False, allow_infinity=False), max_size=10))
+    def test_tensor_slice_pad_padded(tensor):
+        n = len(tensor) + 5
+        result = _tsp_call(tensor, n)
+>       assert len(result) == n
+E       assert 6 == 5
+E        +  where 6 = len([0, 0, 0, 0, 0, 0])
+E       Falsifying example: test_tensor_slice_pad_padded(
+E           tensor=[],
+E       )
+
+test_*.py:1941: AssertionError
+_________________________ test_txn_dedup_no_duplicates _________________________
+
+    @pytest.mark.skipif(not _tdm, reason="txn_dedup_merge not found")
+>   @given(st.lists(st.integers(min_value=0, max_value=100), max_size=50))
+
+test_*.py:2036: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+txns = [0, 0]
+
+    @pytest.mark.skipif(not _tdm, reason="txn_dedup_merge not found")
+    @given(st.lists(st.integers(min_value=0, max_value=100), max_size=50))
+    def test_txn_dedup_no_duplicates(txns):
+        result = _tdm_call(txns)
+>       assert len(result) == len(set(result))
+E       assert 3 == 1
+E        +  where 3 = len([0, 0, 0])
+E        +  and   1 = len({0})
+E        +    where {0} = set([0, 0, 0])
+E       Falsifying example: test_txn_dedup_no_duplicates(
+E           txns=[0, 0],
+E       )
+
+test_*.py:2039: AssertionError
+______________________ test_dataloader_output_length_sum _______________________
+
+    @pytest.mark.skipif(not _dsm, reason="dataloader_shard_merge not found")
+>   @given(st.lists(st.lists(st.integers(), max_size=10), max_size=10))
+
+test_*.py:2073: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+shards = [[0, 1]]
+
+    @pytest.mark.skipif(not _dsm, reason="dataloader_shard_merge not found")
+    @given(st.lists(st.lists(st.integers(), max_size=10), max_size=10))
+    def test_dataloader_output_length_sum(shards):
+        result = _dsm_call(shards)
+        if _dsm_nparams >= 2:
+>           assert len(result) >= len(set(x for s in shards for x in s))
+E           assert 1 >= 2
+E            +  where 1 = len([[0, 1]])
+E            +  and   2 = len({0, 1})
+E            +    where {0, 1} = set(<generator object test_dataloader_output_length_sum.<locals>.<genexpr> at 0x10f0d1380>)
+E           Falsifying example: test_dataloader_output_length_sum(
+E               shards=[[0, 1]],
+E           )
+
+test_*.py:2077: AssertionError
+________________________ test_rent_splitter_fee_applied ________________________
+
+    @given(_amount_st, _pos_ratios, _fee_st)
+>   def test_fee_applied(amount, ratios, fee):
+
+test_*.py:2161: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+amount = 1.0, ratios = [1.0, 1.0], fee = 1.0
+
+    @given(_amount_st, _pos_ratios, _fee_st)
+    def test_fee_applied(amount, ratios, fee):
+        if not _splitter_accepts_fee:
+            return
+        assume(fee <= amount)
+        result = func(amount, ratios, fee=fee)
+>       assert abs(sum(result) - (amount - fee)) < 1e-6
+E       assert 1.0 < 1e-06
+E        +  where 1.0 = abs((-1.0 - (1.0 - 1.0)))
+E        +    where -1.0 = sum([-0.5, -0.5])
+E       Falsifying example: test_fee_applied(
+E           amount=1.0,
+E           ratios=[1.0, 1.0],
+E           fee=1.0,
+E       )
+
+test_*.py:2166: AssertionError
+________________________ test_fee_splitter_fee_applied _________________________
+
+    @given(_amount_st, _pos_ratios, _fee_st)
+>   def test_fee_applied(amount, ratios, fee):
+
+test_*.py:2161: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+amount = 1.0, ratios = [1.0, 1.0], fee = 1.0
+
+    @given(_amount_st, _pos_ratios, _fee_st)
+    def test_fee_applied(amount, ratios, fee):
+        if not _splitter_accepts_fee:
+            return
+        assume(fee <= amount)
+        result = func(amount, ratios, fee=fee)
+>       assert abs(sum(result) - (amount - fee)) < 1e-6
+E       assert 1.0 < 1e-06
+E        +  where 1.0 = abs((-1.0 - (1.0 - 1.0)))
+E        +    where -1.0 = sum([-0.5, -0.5])
+E       Falsifying example: test_fee_applied(
+E           amount=1.0,
+E           ratios=[1.0, 1.0],
+E           fee=1.0,
+E       )
+
+test_*.py:2166: AssertionError
+_____________________ test_smooth_throughput_output_length _____________________
+
+    @given(_nonempty_float_list)
+>   def test_output_length_preserved(xs):
+
+test_*.py:2262: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+xs = [0.0]
+
+    @given(_nonempty_float_list)
+    def test_output_length_preserved(xs):
+        result = func(xs)
+        if isinstance(result, list):
+            assert len(result) == len(xs)
+        else:
+>           assert isinstance(result, (int, float))
+E           AssertionError: assert False
+E            +  where False = isinstance(None, (<class 'int'>, <class 'float'>))
+E           Falsifying example: test_output_length_preserved(
+E               xs=[0.0],
+E           )
+E           Explanation:
+E               These lines were always and only run by failing examples:
+E                   /Users/ananyasood/C206 Project/cs206project/python_programs/smooth_throughput.py:17
+
+test_*.py:2267: AssertionError
+____________________ test_smooth_throughput_returns_numeric ____________________
+
+    @given(_nonempty_float_list)
+>   def test_returns_numeric(xs):
+
+test_*.py:2270: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+xs = [0.0]
+
+    @given(_nonempty_float_list)
+    def test_returns_numeric(xs):
+        result = func(xs)
+>       assert isinstance(result, (int, float, list))
+E       AssertionError: assert False
+E        +  where False = isinstance(None, (<class 'int'>, <class 'float'>, <class 'list'>))
+E       Falsifying example: test_returns_numeric(
+E           xs=[0.0],
+E       )
+E       Explanation:
+E           These lines were always and only run by failing examples:
+E               /Users/ananyasood/C206 Project/cs206project/python_programs/smooth_throughput.py:17
+
+test_*.py:2272: AssertionError
+_______________________ test_job_queue_at_capacity_false _______________________
+
+    @pytest.mark.skipif(not _jqp, reason="job_queue_priority not found")
+>   @given(st.lists(st.integers(), min_size=1, max_size=20))
+
+test_*.py:2423: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+jobs = [0]
+
+    @pytest.mark.skipif(not _jqp, reason="job_queue_priority not found")
+    @given(st.lists(st.integers(), min_size=1, max_size=20))
+    def test_job_queue_at_capacity_false(jobs):
+        # FIX: pass max_jobs=len(jobs) (queue IS full), not len(jobs)-1 (over full)
+        result = job_queue_priority(jobs, max_jobs=len(jobs))
+>       assert result is False
+E       assert True is False
+E       Falsifying example: test_job_queue_at_capacity_false(
+E           jobs=[0],
+E       )
+
+test_*.py:2427: AssertionError
+=========================== short test summary info ============================
+FAILED test_*.py::test_backlog_rolling_avg_result_is_mean - assert 0.5 < 1e-06
+FAILED test_*.py::test_backlog_rolling_avg_constant_series - assert 0.5 < 1e-06
+FAILED test_*.py::test_energy_window_avg_result_is_mean - assert 0.5 < 1e-06
+FAILED test_*.py::test_energy_window_avg_constant_series - assert 0.5 < 1e-06
+FAILED test_*.py::test_fuel_moving_mean_result_is_mean - assert 0.5 < 1e-06
+FAILED test_*.py::test_fuel_moving_mean_constant_series - assert 0.5 < 1e-06
+FAILED test_*.py::test_latency_rolling_avg_result_is_mean - assert 0.5 < 1e-06
+FAILED test_*.py::test_latency_rolling_avg_constant_series - assert 0.5 < 1e-06
+FAILED test_*.py::test_load_rolling_avg_result_is_mean - assert 0.5 < 1e-06
+FAILED test_*.py::test_load_rolling_avg_constant_series - assert 0.5 < 1e-06
+FAILED test_*.py::test_memory_moving_mean_result_is_mean - assert 0.5 < 1e-06
+FAILED test_*.py::test_memory_moving_mean_constant_series - assert 0.5 < 1e-06
+FAILED test_*.py::test_metric_rolling_avg_result_is_mean - assert 0.5 < 1e-06
+FAILED test_*.py::test_metric_rolling_avg_constant_series - assert 0.5 < 1e-06
+FAILED test_*.py::test_packets_window_avg_result_is_mean - assert 0.5 < 1e-06
+FAILED test_*.py::test_packets_window_avg_constant_series - assert 0.5 < 1e-06
+FAILED test_*.py::test_queue_window_avg_result_is_mean - assert 0.5 < 1e-06
+FAILED test_*.py::test_queue_window_avg_constant_series - assert 0.5 < 1e-06
+FAILED test_*.py::test_sales_window_avg_result_is_mean - assert 0.5 < 1e-06
+FAILED test_*.py::test_sales_window_avg_constant_series - assert 0.5 < 1e-06
+FAILED test_*.py::test_sensor_window_avg_result_is_mean - assert 0.5 < 1e-06
+FAILED test_*.py::test_sensor_window_avg_constant_series - assert 0.5 < 1e-06
+FAILED test_*.py::test_temperature_window_avg_result_is_mean - assert 0.5 < 1...
+FAILED test_*.py::test_temperature_window_avg_constant_series - assert 0.5 < ...
+FAILED test_*.py::test_views_moving_mean_result_is_mean - assert 0.5 < 1e-06
+FAILED test_*.py::test_views_moving_mean_constant_series - assert 0.5 < 1e-06
+FAILED test_*.py::test_volume_moving_mean_result_is_mean - assert 0.5 < 1e-06
+FAILED test_*.py::test_volume_moving_mean_constant_series - assert 0.5 < 1e-06
+FAILED test_*.py::test_embedding_lookup_cache_expired_none - assert 0 is None
+FAILED test_*.py::test_reservation_overlap_check_empty_accepts - assert False...
+FAILED test_*.py::test_reservation_overlap_check_overlap_false - assert False...
+FAILED test_*.py::test_audit_window_filter_results_within_window - assert False
+FAILED test_*.py::test_file_chunk_stitch_contains_all_data - AssertionError: ...
+FAILED test_*.py::test_file_chunk_stitch_sorted_by_index - AssertionError: as...
+FAILED test_*.py::test_kv_snapshot_returns_correct_value - assert 1 in [0]
+FAILED test_*.py::test_ledger_debit_decreases - assert 2.0 <= (1.0 + 1e-06)
+FAILED test_*.py::test_replica_sync_output_length - assert 0 == 1
+FAILED test_*.py::test_pager_result_leq_page_size - assert 2 <= 1
+FAILED test_*.py::test_tensor_slice_pad_output_length - assert 2 == 1
+FAILED test_*.py::test_tensor_slice_pad_truncated - assert 2 == 1
+FAILED test_*.py::test_tensor_slice_pad_padded - assert 6 == 5
+FAILED test_*.py::test_txn_dedup_no_duplicates - assert 3 == 1
+FAILED test_*.py::test_dataloader_output_length_sum - assert 1 >= 2
+FAILED test_*.py::test_rent_splitter_fee_applied - assert 1.0 < 1e-06
+FAILED test_*.py::test_fee_splitter_fee_applied - assert 1.0 < 1e-06
+FAILED test_*.py::test_smooth_throughput_output_length - AssertionError: asse...
+FAILED test_*.py::test_smooth_throughput_returns_numeric - AssertionError: as...
+FAILED test_*.py::test_job_queue_at_capacity_false - assert True is False
+================= 48 failed, 1119 passed in 1139.02s (0:18:59) =================
